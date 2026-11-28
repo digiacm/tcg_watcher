@@ -10593,7 +10593,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-prismatic-evolutions-mini-tin-set-en"
   },
   "Pikaversum:14798614790518": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG - Prismatic Evolutions Elite Trainer Box - (EN)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-prismatic-evolutions-elite-trainer-box-en"
@@ -12003,7 +12003,7 @@
     "url": "https://japhunter.ch/products/dragon-ball-fusion-world-battle-pack-10-japanese-edition"
   },
   "JapHunter:15328333857091": {
-    "available": true,
+    "available": false,
     "title": "Dragon Ball Fusion World 2nd Complete Card Collection Book + 2 Limited Cards | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/dragon-ball-fusion-world-2nd-complete-card-collection-book-2-limited-cards-japanese-edition"
@@ -15621,7 +15621,7 @@
     "url": "https://pokeuri.ch/products/ug-toploader-3-x-4-25-ct"
   },
   "PokeUri:14847160385916": {
-    "available": true,
+    "available": false,
     "title": "POKÉMON BOOSTERBUNDLE SCARLET & VIOLET: PRISMATIC EVOLUTIONS -DE-",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-boosterbundle-scarlet-violet-prismatic-evolutions"
@@ -19635,8 +19635,8 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-sv10-the-glory-of-team-rocket-booster-display-jap"
   },
   "Mr. Packhouse:10628785176915": {
-    "available": false,
-    "title": "Pokémon Wachsendes Chaos DE",
+    "available": true,
+    "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Wachsendes Chaos (ME04) – Booster (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-wachsendes-chaos-de"
   },
@@ -22983,7 +22983,7 @@
     "url": "https://ryu.land/products/pok-mon-30th-30th-celebration-zapdos-articuno-moltres-poster-collection"
   },
   "RyuLand:15979369529674": {
-    "available": false,
+    "available": true,
     "title": "Pokémon - 30th - 30th Celebration - Elite Trainer Box",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/pok-mon-30th-30th-celebration-elite-trainer-box"
@@ -23199,7 +23199,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-mega-evolution-delta-reign-booster"
   },
   "BoosterBox:15997004874102": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 30th Celebration Ultra Premium Collection Night (30 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30th-celebration-ultra-premium-collection-night-en"
@@ -24459,7 +24459,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-kampfstile-3-pack-blister-evoli-de"
   },
   "Mr. Packhouse:11066061848915": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Sammelkartenspiel – Bellektro-V-Kollektion (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-bellektro-v-kollektion-de"
@@ -24609,7 +24609,7 @@
     "url": "https://japhunter.ch/products/pokemon-sparkling-radiance-pikachu-ex-exclusive-gift-box-simplified-chinese-edition"
   },
   "PokeUri:16219882586492": {
-    "available": true,
+    "available": false,
     "title": "PRE-ORDER: POKÉMON DISPLAY: AURA SEEKER",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-display-aura-seeker"
@@ -25039,5 +25039,11 @@
     "title": "Pokémon AR Cards MEGA Aura Seeker (M7) | Art Rare Singles | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-ar-cards-mega-aura-seeker-m7-japanese"
+  },
+  "RyuLand:16053568569674": {
+    "available": true,
+    "title": "Pokémon - 30th - 30th Celebration - Booster Bundle",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/pok-mon-30th-30th-celebration-booster-bundle"
   }
 }
