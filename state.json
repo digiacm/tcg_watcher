@@ -24609,7 +24609,7 @@
     "url": "https://japhunter.ch/products/pokemon-sparkling-radiance-pikachu-ex-exclusive-gift-box-simplified-chinese-edition"
   },
   "PokeUri:16219882586492": {
-    "available": false,
+    "available": true,
     "title": "PRE-ORDER: POKÉMON DISPLAY: AURA SEEKER",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-display-aura-seeker"
@@ -25045,5 +25045,11 @@
     "title": "Pokémon - 30th - 30th Celebration - Booster Bundle",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/pok-mon-30th-30th-celebration-booster-bundle"
+  },
+  "PokeUri:16229205180796": {
+    "available": true,
+    "title": "DRAGON BALL SUPER FUSION WORLD FB11 BRIGHTNESS OF HOPE DISPLAY",
+    "shop": "PokeUri",
+    "url": "https://pokeuri.ch/products/dragon-ball-super-fusion-world-fb11-brightness-of-hope-display"
   }
 }
