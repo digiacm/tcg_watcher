@@ -213,7 +213,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-top-trainer-box-mega-entwicklung-dunkelnacht"
   },
   "Cardmaniac:8622110081199": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Premium-Kollektion Mega-Quajutsu-ex",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-premium-kollektion-mega-quajutsu-ex"
@@ -3003,7 +3003,7 @@
     "url": "https://pikaversum.ch/products/gardevoir-ex-delta-species-ccc-93-101"
   },
   "Pikaversum:15821868728694": {
-    "available": true,
+    "available": false,
     "title": "Rocket's Admin. (German) [CCC - 86/109]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/rocket-s-admin-ccc-86-109"
@@ -5037,7 +5037,7 @@
     "url": "https://pikaversum.ch/products/houndstone-073-063-m1s-073-063"
   },
   "Pikaversum:15741101900150": {
-    "available": true,
+    "available": false,
     "title": "Premium Power Pro - 081/063 [m1L - 081/063]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/premium-power-pro-081-063-m1l-081-063"
@@ -5121,7 +5121,7 @@
     "url": "https://pikaversum.ch/products/snorunt-200-193-m2a-200-193"
   },
   "Pikaversum:15782953648502": {
-    "available": true,
+    "available": false,
     "title": "Ninjask - 065/063 [m1S - 065/063]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/ninjask-065-063-m1s-065-063"
@@ -7173,7 +7173,7 @@
     "url": "https://pikaversum.ch/products/toxtricity-089-080-m2-inferno-x-655868"
   },
   "Pikaversum:15476507017590": {
-    "available": true,
+    "available": false,
     "title": "Wigglytuff - 091/080 [M2 - 091/80]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/wigglytuff-091-080-m2-inferno-x-655870"
@@ -12111,7 +12111,7 @@
     "url": "https://japhunter.ch/products/dragon-ball-super-card-game-fusion-world-energy-marker-pack-2nd-anniversary-edition-japanese"
   },
   "JapHunter:15298738782531": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Gem Pack Vol. 5 Booster Box Display (CHN)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-gem-pack-vol-5-display-chn"
@@ -13449,7 +13449,7 @@
     "url": "https://japhunter.ch/products/wild-force-display-sv5k-copie"
   },
   "JapHunter:9605002953027": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Wild Force sv5K Japanese Booster Box Display",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/wild-force-display-sv5k"
@@ -21309,7 +21309,7 @@
     "url": "https://japhunter.ch/products/psa-10-hiroshimas-pikachu-261-sv-p-pokemon-center-hiroshima-japanese-promo"
   },
   "JapHunter:15434817831235": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Mega Kangaskhan ex SAR #089/063 – Mega Symphonia Japanese M1S",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-mega-kangaskhan-ex-sar-089-063-mega-symphonia-japanese-m1s"
@@ -23020,13 +23020,13 @@
   },
   "PokeAlp:16140111479115": {
     "available": true,
-    "title": "Pokémon White Flare | Display Petite ou Grosse Boîte | Édition Chinoise",
+    "title": "Pokémon White Flare | Display Slim Box ou Jumbo Box | Édition Chinoise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-white-flare-display-edition-chinoise"
   },
   "PokeAlp:16140111380811": {
     "available": true,
-    "title": "Pokémon Black Bolt | Display Petite ou Grosse Boîte | Édition Chinoise",
+    "title": "Pokémon Black Bolt | Display Slim Box ou Jumbo Box | Édition Chinoise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-black-bolt-display-edition-chinoise"
   },
@@ -23055,7 +23055,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-tin-bundle-30th-celebration-quajutsu-ex-mega-moonlit-mega-gengar-ex-deutsch"
   },
   "Pikaversum:15994549993846": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG Tin Bundle: 30th Celebration Quajutsu-ex + Mega Moonlit Mega-Pixi-ex (Deutsch)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-tin-bundle-30th-celebration-quajutsu-ex-mega-moonlit-mega-pixi-ex-deutsch"
@@ -24069,7 +24069,7 @@
     "url": "https://pikaversum.ch/products/emcee-s-hype-128-103-dlr-128-103"
   },
   "Pikaversum:16004674060662": {
-    "available": true,
+    "available": false,
     "title": "Groudon [DLR - 111/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/groudon-111-103-dlr-111-103"
@@ -24303,7 +24303,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-three-pack-blister-mega-entwicklung-delta-herrschaft"
   },
   "Pikaversum:16013682704758": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG – 30th Celebration Card Set: Alle 27 Starter-Promos (JPN)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-30th-celebration-card-set-27-starter-promos-jpn"
@@ -24417,7 +24417,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-prismatic-evolutions-lucario-ex-tyranitar-ex-premium-collection-en"
   },
   "Mr. Packhouse:11066065322323": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Scarlet & Violet – 151 – Blooming Waters Premium Collection (EN)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-151-blooming-waters-premium-collection-en"
@@ -24465,19 +24465,19 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-bellektro-v-kollektion-de"
   },
   "Mr. Packhouse:11066058703187": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Mega Evolution – Perfect Order – Blister(EN)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-perfect-order-blister-10er-en"
   },
   "Mr. Packhouse:11066058604883": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Mega Evolution – Chaos Rising – Blister (EN)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-chaos-rising-blister-10er-en"
   },
   "Mr. Packhouse:11066058572115": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Sammelkartenspiel – Mimigma-ex-Kollektion (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-mimigma-ex-kollektion-de"
@@ -24585,7 +24585,7 @@
     "url": "https://pokealp.ch/products/pokemon-jeu-de-societe-es-tu-de-la-team-rocket-edition-japonaise"
   },
   "Mr. Packhouse:10628851040595": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Fatale Flammen (ME02) – Booster (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-fatale-flammen-booster"
@@ -24742,7 +24742,7 @@
   },
   "Mr. Packhouse:10628812472659": {
     "available": true,
-    "title": "Pokémon Gem Pack VOL.2 CBB2C Box CH",
+    "title": "Pokémon Gem Pack Vol. 2 (CBB2C) Booster Box – Vereinfachtes Chinesisch (CN)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-gem-pack-vol-2-cbb2c-box-ch"
   },
@@ -24849,7 +24849,7 @@
     "url": "https://pikaversum.ch/products/seel-116-cosmos-holo-mep-116"
   },
   "Pikaversum:16045433586038": {
-    "available": true,
+    "available": false,
     "title": "Kyogre [MEP - 117]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/kyogre-117-mep-117"
@@ -25041,7 +25041,7 @@
     "url": "https://japhunter.ch/products/pokemon-ar-cards-mega-aura-seeker-m7-japanese"
   },
   "RyuLand:16053568569674": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - 30th - 30th Celebration - Booster Bundle",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/pok-mon-30th-30th-celebration-booster-bundle"
@@ -25051,5 +25051,23 @@
     "title": "DRAGON BALL SUPER FUSION WORLD FB11 BRIGHTNESS OF HOPE DISPLAY",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/dragon-ball-super-fusion-world-fb11-brightness-of-hope-display"
+  },
+  "BoosterBox:16051355812214": {
+    "available": true,
+    "title": "Pokémon Prismatische Entwicklungen (SV08.5) Mini-Tin (2 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-prismatische-entwicklungen-tin-de"
+  },
+  "BoosterBox:16051355779446": {
+    "available": true,
+    "title": "Pokémon Fatale Flammen (ME02) Top-Trainer-Box (9 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-fatale-flammen-etb-de"
+  },
+  "BoosterBox:16051355746678": {
+    "available": true,
+    "title": "Pokémon Erhabene Helden (ME02.5) Top-Trainer-Box (9 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-erhabene-helden-etb-de"
   }
 }
