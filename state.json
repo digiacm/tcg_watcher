@@ -2758,7 +2758,7 @@
   },
   "Pikaversum:15857986699638": {
     "available": true,
-    "title": "Wailord-ex [PBL - 016/084]",
+    "title": "Wailord ex [PBL - 016/084]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/wailord-ex-016-084-me05-pitch-black-704773"
   },
@@ -2841,7 +2841,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-2-pack-blister"
   },
   "Pikaversum:15839832637814": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG: 30th Celebration Elite Trainer Box",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-elite-trainer-box"
@@ -3273,7 +3273,7 @@
     "url": "https://pikaversum.ch/products/alcremie-v-full-art-shf-064-072"
   },
   "Pikaversum:15808379552118": {
-    "available": true,
+    "available": false,
     "title": "Lapras V (German) [SHFSV - SV110/SV122]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/lapras-v-shfsv-sv110-sv122"
@@ -13575,7 +13575,7 @@
     "url": "https://japhunter.ch/products/paradise-dragona-display-sv7a"
   },
   "JapHunter:9594634797379": {
-    "available": false,
+    "available": true,
     "title": "Pokémon VSTAR Universe s12a Japanese Booster Box Display | High Class Set",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/vstar-univers-display-s12a"
@@ -20097,7 +20097,7 @@
     "url": "https://boosterbox.ch/products/pokemon-bundle-ascended-heroes-tin-mega-zygarde-en"
   },
   "BoosterBox:15826351686006": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Mega Charizard X ex Tin (4 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-mega-charizard-x-ex-tin-en"
@@ -22659,7 +22659,7 @@
     "url": "https://pikaversum.ch/products/ultra-pro-uv-one-touch-magnetic-holder-booster-pack"
   },
   "JapHunter:15467872092483": {
-    "available": false,
+    "available": true,
     "title": "The Secret Hunt Booster | Japanese Pokémon Mystery Pack | 50% SR or SAR Chance",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/the-secret-hunt-booster-japanese-pokemon-mystery-pack-sr-sar"
@@ -23589,7 +23589,7 @@
     "url": "https://pikaversum.ch/products/adventure-lantern-dlr-090-103"
   },
   "Pikaversum:16004711547254": {
-    "available": true,
+    "available": false,
     "title": "Carvanha (German) [DLR - 061/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/carvanha-dlr-061-103"
@@ -24795,7 +24795,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-30th-celebration-booster-pack"
   },
   "Pikaversum:16042940039542": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG: 30th Celebration – Tech Sticker Collection (Englisch)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-tech-sticker-collection-englisch"
@@ -25069,5 +25069,35 @@
     "title": "Pokémon Erhabene Helden (ME02.5) Top-Trainer-Box (9 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-erhabene-helden-etb-de"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-aura-seeker-m7-booster-pack/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution – Aura Seeker (M7) – Booster Pack",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-aura-seeker-m7-booster-pack/"
+  },
+  "PokeAlp:16244851900747": {
+    "available": true,
+    "title": "Pokémon MEGA x MEGA Parade (M7a) | Boîte Japonaise — 10 Boosters",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-mega-x-mega-parade-m7a-display-japonais-10-boosters"
+  },
+  "BoosterBox:16056506646902": {
+    "available": true,
+    "title": "Pokémon Charizard ex Special Collection (5 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-charizard-ex-special-collection-en"
+  },
+  "BoosterBox:16056506548598": {
+    "available": true,
+    "title": "Pokémon Erhabene Helden Premium-Poster-Kollektion Mega-Lucario-ex",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-erhabene-helden-premium-poster-kollektion-lucario-de"
+  },
+  "BoosterBox:16056506351990": {
+    "available": true,
+    "title": "Pokémon Prismatische Entwicklungen (SV08.5) Top-Trainer-Box (9 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-prismatische-entwicklungen-etb-de"
   }
 }
