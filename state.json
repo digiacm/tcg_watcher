@@ -15,7 +15,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-espeon-ex-umbreon-ex-30th-celebration-premium-deck-set"
   },
   "Cardmaniac:8697568133295": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – 30th Celebration Booster Box",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-30th-celebration-booster-box"
@@ -17913,7 +17913,7 @@
     "url": "https://ryu.land/products/ultra-pro-pokemon-mega-charizard-alcove-flip-deck-box"
   },
   "RyuLand:15231613698378": {
-    "available": true,
+    "available": false,
     "title": "Ultra Pro - Pokémon - Mega Charizard - Deck Box",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/ultra-pro-mega-charizard-x-deck-box"
@@ -17973,7 +17973,7 @@
     "url": "https://ryu.land/products/pokemon-scarlet-violet-moltres-ultra-premium-collection-copy"
   },
   "RyuLand:15170755166538": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - M2 - Mega Evolutions - Inferno X - Booster Display [JP]",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/pokemon-m2-mega-evolutions-inferno-x-booster-display-jp"
@@ -24135,7 +24135,7 @@
     "url": "https://pokealp.ch/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-night-en"
   },
   "Mr. Packhouse:11079171473747": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Delta-Herrschaft (ME06) – Booster (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-delta-herrschaft-booster-de"
@@ -25135,5 +25135,29 @@
     "title": "Pokémon - Lucario Elite Series 9-Pocket Zippered Pro-Binder",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-lucario-elite-series-9-pocket-zippered-pro-binder"
+  },
+  "RyuLand:16268569248074": {
+    "available": true,
+    "title": "[Box Break] Pokémon - M7 - Mega Evolution - Aura Seeker - Booster [JP]",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/box-break-pok-mon-m7-mega-evolution-aura-seeker-booster-jp"
+  },
+  "Mr. Packhouse:11182268449107": {
+    "available": true,
+    "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Fatale Flammen (ME02) – Booster Bundle (DE)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-fatale-flammen-booster-bundle-de"
+  },
+  "Mr. Packhouse:11182268744019": {
+    "available": true,
+    "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung (ME01) – Booster (DE)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-de"
+  },
+  "Mr. Packhouse:11182268809555": {
+    "available": true,
+    "title": "Pokémon JCC – Épée et Bouclier – Astres Radieux (EB10) – Booster (FR)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-astres-radieux-booster-fr"
   }
 }
