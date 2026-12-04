@@ -2577,7 +2577,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-mini-tin-display-10-mini-tins"
   },
   "Pikaversum:15867144110454": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG: 30th Celebration Booster Bundle",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-booster-bundle"
@@ -12159,7 +12159,7 @@
     "url": "https://japhunter.ch/products/dragon-ball-visual-adventure-premium-set-vol-1-complete-collector-edition-march-2026-release"
   },
   "JapHunter:15264638206275": {
-    "available": false,
+    "available": true,
     "title": "Premium 360-Card Binder Zip Binder for TCG Cards (9-Pocket)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/premium-360-card-binder-zip-binder-for-tcg-cards-9-pocket"
@@ -12568,7 +12568,7 @@
   },
   "JapHunter:14753467302211": {
     "available": true,
-    "title": "Mystery Pack \"Nostalgia\" Black Edition (Japanese Cards)",
+    "title": "Mystery Pack \"Nostalgia\" (Japanese Cards)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/mistery-japan-booster-nostalgia"
   },
@@ -13341,7 +13341,7 @@
     "url": "https://japhunter.ch/products/pokemon-bath-ball-evee"
   },
   "JapHunter:14682573963587": {
-    "available": false,
+    "available": true,
     "title": "Toploader - 35PT (25x Pack) | 63×88mm | Premium Card Protection | Clear Hard Cases",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/toploaders-regular-size-25-pack"
@@ -20313,7 +20313,7 @@
     "url": "https://boosterbox.ch/products/pokemon-perfect-order-display-en"
   },
   "Zaibatsu:11226849935702": {
-    "available": false,
+    "available": true,
     "title": "Pokémon | 30th Celebration - 10x Booster Bundle Boxen | 02.10.26",
     "shop": "Zaibatsu",
     "url": "https://zaibatsu.ch/products/pokemon-30th-celebration-10x-booster-bundle-boxen-02-10-26"
@@ -21369,7 +21369,7 @@
     "url": "https://japhunter.ch/products/psa-10-vaporeon-ex-sar-205-187-terastal-fest-ex-japanese-sv8a"
   },
   "JapHunter:15436326469955": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Flareon ex SAR #202/187 – Terastal Fest ex Japanese SV8a",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-flareon-ex-sar-202-187-terastal-fest-ex-japanese-sv8a"
@@ -22695,7 +22695,7 @@
     "url": "https://ryu.land/products/pok-mon-30th-30th-celebration-mini-tin"
   },
   "RyuLand:15979370676554": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - 30th - 30th Celebration - Greninja & Sylveon - Tin",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/pok-mon-30th-30th-celebration-greninja-sylveon-tin"
@@ -24915,7 +24915,7 @@
     "url": "https://pokeuri.ch/products/pokemon-30-jahre-premium-kollektion-ditto"
   },
   "PokeUri:16226739454332": {
-    "available": true,
+    "available": false,
     "title": "POKÉMON 30TH ANNIVERSAIRE CELLECTION PREMIU8M MÉTAMORPH",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pokemon-30th-anniversaire-cellection-premiu8m-metamorph"
@@ -25099,5 +25099,17 @@
     "title": "Pokémon Prismatische Entwicklungen (SV08.5) Top-Trainer-Box (9 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-prismatische-entwicklungen-etb-de"
+  },
+  "Cardmaniac:10408461533359": {
+    "available": true,
+    "title": "Dragon Ball Super Card Game – CHROMATIC ASCENSION Booster Display (ULTRA-BOUT Series 05) [DBS-B32]",
+    "shop": "Cardmaniac",
+    "url": "https://cardmaniac.ch/products/dragon-ball-super-card-game-chromatic-ascension-booster-display-ultra-bout-series-05-dbs-b32"
+  },
+  "PokeAlp:16250841596235": {
+    "available": true,
+    "title": "Pokémon Coffret Cadeau Pikachu-ex Sparkling Radiance | 21 Boosters + Promo | Édition Chinoise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-coffret-cadeau-pikachu-ex-sparkling-radiance-21-boosters-chinois"
   }
 }
