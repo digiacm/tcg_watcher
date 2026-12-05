@@ -25059,7 +25059,7 @@
     "url": "https://boosterbox.ch/products/pokemon-prismatische-entwicklungen-tin-de"
   },
   "BoosterBox:16051355779446": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Fatale Flammen (ME02) Top-Trainer-Box (9 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-fatale-flammen-etb-de"
@@ -25159,5 +25159,11 @@
     "title": "Pokémon JCC – Épée et Bouclier – Astres Radieux (EB10) – Booster (FR)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-astres-radieux-booster-fr"
+  },
+  "PokeAlp:16248956518731": {
+    "available": true,
+    "title": "Pokémon Aura Seeker (M7) | Booster Japonais",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-aura-seeker-m7-booster-japonais"
   }
 }
