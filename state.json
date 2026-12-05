@@ -14427,7 +14427,7 @@
     "url": "https://pokeuri.ch/products/first-partner-illustration-collection"
   },
   "PokeUri:16032615072124": {
-    "available": false,
+    "available": true,
     "title": "POKÉMON DISPLAY: STORM EMERALDA",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-display-storm-emeralda"
@@ -14463,7 +14463,7 @@
     "url": "https://pokeuri.ch/products/pokemon-mega-evolution-mega-greninja-ex-premium-collection-en"
   },
   "PokeUri:16009079390588": {
-    "available": false,
+    "available": true,
     "title": "POKÉMON DISPLAY ABYSS EYE",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pokemon-display-abyss-eye"
@@ -14841,7 +14841,7 @@
     "url": "https://pokeuri.ch/products/pre-order-pokemon-etb-mega-evolution-perfect-order"
   },
   "PokeUri:15856556769660": {
-    "available": false,
+    "available": true,
     "title": "POKÉMON DISPLAY NIHIL ZERO",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pokemon-display-munikis-zero"
@@ -16779,7 +16779,7 @@
     "url": "https://detsuki.ch/products/pokemon-team-rockets-mewtwo-ex-box"
   },
   "Detsuki:15097477136728": {
-    "available": false,
+    "available": true,
     "title": "Mega Pokémon Paldea Region Team 79 pieces",
     "shop": "Detsuki",
     "url": "https://detsuki.ch/products/mega-pokemon-paldea-region-team-79-pieces"
@@ -16791,13 +16791,13 @@
     "url": "https://detsuki.ch/products/mega-pokemon-pikachu-zubat-building-toy-kit"
   },
   "Detsuki:15097478938968": {
-    "available": false,
+    "available": true,
     "title": "Mega Pokémon Charmander's Fire-Type Spin 81 Pieces",
     "shop": "Detsuki",
     "url": "https://detsuki.ch/products/mega-pokemon-charmanders-fire-type-spin-building-toy-kit-with-figure-81-pieces"
   },
   "Detsuki:15097483395416": {
-    "available": false,
+    "available": true,
     "title": "Mega Pokémon Water-Type Trainer Team 79 pieces",
     "shop": "Detsuki",
     "url": "https://detsuki.ch/products/mega-pokemon-water-type-trainer-team"
@@ -23391,7 +23391,7 @@
     "url": "https://pokealp.ch/products/pokemon-super-electric-breaker-sv8-display-japonais-scelle"
   },
   "Zaibatsu:11452214083926": {
-    "available": true,
+    "available": false,
     "title": "Pokémon |  30th Celebration | Elite Trainer Box + Battle Deck Set Bundle - EN",
     "shop": "Zaibatsu",
     "url": "https://zaibatsu.ch/products/pokemon-30th-celebration-destined-rivals-elite-trainer-box-bundle-en-02-10-2026-kopie"
@@ -25165,5 +25165,47 @@
     "title": "Pokémon Aura Seeker (M7) | Booster Japonais",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-aura-seeker-m7-booster-japonais"
+  },
+  "Cardmaniac:10412798410927": {
+    "available": true,
+    "title": "Pokémon TCG – Fatale Flammen Booster Box (18 Boosters)",
+    "shop": "Cardmaniac",
+    "url": "https://cardmaniac.ch/products/pokemon-tcg-fatale-flammen-booster-box-18-boosters"
+  },
+  "Detsuki:15978083221848": {
+    "available": true,
+    "title": "Pokémon 30th Celebration Battle Deck",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-30th-celebration-battle-deck"
+  },
+  "Detsuki:15924779188568": {
+    "available": true,
+    "title": "Pokémon 30th Celebration Tech Sticker Collection Set",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-30th-celebration-tech-sticker-collection"
+  },
+  "Detsuki:15978060382552": {
+    "available": true,
+    "title": "Pokémon 30th Celebration Mini Tin",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-30th-celebration-mini-tin"
+  },
+  "Detsuki:15978046718296": {
+    "available": true,
+    "title": "Pokémon 30th Celebration Booster Bundle",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-30th-celebration-booster-bundle"
+  },
+  "Detsuki:15919418311000": {
+    "available": true,
+    "title": "Pokémon 30th Celebration 2-Pack Blister",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-30th-celebration-2-pack-blister"
+  },
+  "Detsuki:15924719026520": {
+    "available": true,
+    "title": "Pokémon 30th Celebration Poster Collection",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-30th-celebration-poster-collection"
   }
 }
