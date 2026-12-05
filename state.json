@@ -13905,7 +13905,7 @@
     "url": "https://pokealp.ch/products/pikachu-020-mp-promo-mcdonalds-japon-2025-carte-japonaise"
   },
   "PokeAlp:15852691259723": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Start Deck 100 — Battle Collection | Deck Aléatoire 60 Cartes | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-start-deck-100-battle-collection-deck-aleatoire-japonais"
@@ -21999,7 +21999,7 @@
     "url": "https://japhunter.ch/products/pokemon-regne-delta-me06-coffret-dresseur-d-elite-etb-mega-rayquaza-francais"
   },
   "JapHunter:15446300950851": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Gem Pack Vol.7 Booster Box Display (CBB7C) | Simplified Chinese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-gem-pack-vol-7-psyduck-booster-box-display-simplified-chinese-edition"
@@ -25149,7 +25149,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-fatale-flammen-booster-bundle-de"
   },
   "Mr. Packhouse:11182268744019": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung (ME01) – Booster (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-de"
@@ -25203,9 +25203,69 @@
     "url": "https://detsuki.ch/products/pokemon-30th-celebration-2-pack-blister"
   },
   "Detsuki:15924719026520": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 30th Celebration Poster Collection",
     "shop": "Detsuki",
     "url": "https://detsuki.ch/products/pokemon-30th-celebration-poster-collection"
+  },
+  "JapHunter:15505179541827": {
+    "available": true,
+    "title": "PSA 10 Charizard VMAX SSR #308/190 – Shiny Star V (S4a) Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-charizard-vmax-ssr-308-190-shiny-star-v-s4a-japanese"
+  },
+  "JapHunter:15505179509059": {
+    "available": true,
+    "title": "PSA 10 Espeon V SR Alternate Art #081/069 – Eevee Heroes (S6a) Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-espeon-v-sr-alternate-art-081-069-eevee-heroes-s6a-japanese"
+  },
+  "JapHunter:15505178984771": {
+    "available": true,
+    "title": "PSA 10 Flareon Yu Nagaba Promo #065/SV-P – Yu Nagaba x Pokémon Card Game Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-flareon-yu-nagaba-promo-065-sv-p-japanese"
+  },
+  "JapHunter:15505178952003": {
+    "available": true,
+    "title": "PSA 10 Arceus V Promo #267/S-P – Pokémon Legends: Arceus Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-arceus-v-promo-267-s-p-pokemon-legends-arceus-japanese"
+  },
+  "JapHunter:15505178919235": {
+    "available": true,
+    "title": "PSA 10 Charizard CHR #187/184 – VMAX Climax (S8b) Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-charizard-chr-187-184-vmax-climax-s8b-japanese"
+  },
+  "JapHunter:15505178886467": {
+    "available": true,
+    "title": "PSA 10 Suicune GX RR #028/095 – Super-Burst Impact (SM8) Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-suicune-gx-rr-028-095-super-burst-impact-sm8-japanese"
+  },
+  "Mr. Packhouse:11197515530579": {
+    "available": true,
+    "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Delta-Herrschaft (ME06) – Booster Display (DE)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-delta-herrschaft-booster-display-de"
+  },
+  "Mr. Packhouse:11199267406163": {
+    "available": true,
+    "title": "Pokémon JCC – Épée et Bouclier – Astres Radieux (EB10) – Booster Display (FR)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-astres-radieux-booster-display-fr"
+  },
+  "Mr. Packhouse:11197468049747": {
+    "available": true,
+    "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Fatale Flammen (ME02) – Booster Display (DE)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-fatale-flammen-me02-booster-display-de"
+  },
+  "Mr. Packhouse:11197317382483": {
+    "available": true,
+    "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung (ME01) – Booster Display (DE)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-display-de"
   }
 }
