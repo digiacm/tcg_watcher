@@ -33,7 +33,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-alola-kokowei"
   },
   "Cardmaniac:8686140424367": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Lucario",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-lucario"
@@ -3376,7 +3376,7 @@
   },
   "Pikaversum:15808378536310": {
     "available": true,
-    "title": "Pikachu [CLB - 005/025]",
+    "title": "Pikachu [CEL - 005/025]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pikachu-clb-005-025"
   },
@@ -3532,7 +3532,7 @@
   },
   "Pikaversum:15806916821366": {
     "available": true,
-    "title": "Fliegendes Pikachu V [CLB - 006/025]",
+    "title": "Fliegendes Pikachu V [CEL - 006/025]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/flying-pikachu-v-clb-006-025"
   },
@@ -23212,7 +23212,7 @@
   },
   "JapHunter:15475188695363": {
     "available": false,
-    "title": "Mystery Slab Premium – Japanese Pokémon PSA 10 |",
+    "title": "Mystery Slab Premium | Japanese Pokémon PSA 10 |",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/mystery-slab-premium-japanese-pokemon-psa-10-limited-edition"
   },
@@ -25095,7 +25095,7 @@
     "url": "https://boosterbox.ch/products/pokemon-erhabene-helden-premium-poster-kollektion-lucario-de"
   },
   "BoosterBox:16056506351990": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Prismatische Entwicklungen (SV08.5) Top-Trainer-Box (9 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-prismatische-entwicklungen-etb-de"
@@ -25285,5 +25285,23 @@
     "title": "Mega Malamar ex [DLR - 069/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/mega-malamar-ex-069-103-dlr-069-103"
+  },
+  "PokeAlp:16260074078539": {
+    "available": true,
+    "title": "Dragon Ball Fusion World Reach the God (FB12) | Booster Japonais",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/dragon-ball-fusion-world-reach-the-god-fb12-booster-japonais"
+  },
+  "PokeAlp:16260073947467": {
+    "available": true,
+    "title": "Dragon Ball Fusion World Story Booster 01 (ST01) | Booster Japonais",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/dragon-ball-fusion-world-story-booster-01-st01-booster-japonais"
+  },
+  "PokeAlp:16260074013003": {
+    "available": true,
+    "title": "Dragon Ball Fusion World Brightness of Hope (FB11) | Booster Japonais",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/dragon-ball-fusion-world-brightness-of-hope-fb11-booster-japonais"
   }
 }
