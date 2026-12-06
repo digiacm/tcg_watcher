@@ -69,7 +69,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-kollektion-30-jahre-feelinara-ex"
   },
   "Cardmaniac:8685453639855": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Ordner-Kollektion 30 Jahre",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-ordner-kollektion-30-jahre"
@@ -2655,7 +2655,7 @@
     "url": "https://pikaversum.ch/products/cinccino-ex-105-086-cri-105-086"
   },
   "Pikaversum:15858952798582": {
-    "available": true,
+    "available": false,
     "title": "Claydol - 090/083 [m4 - 090/083]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/claydol-090-083-m4-090-083"
@@ -2685,7 +2685,7 @@
     "url": "https://pikaversum.ch/products/frogadier-087-083-m4-087-083"
   },
   "Pikaversum:15858952569206": {
-    "available": true,
+    "available": false,
     "title": "Bastiodon - 091/081 [M5 - 091/081]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/bastiodon-091-081-m5-091-081"
@@ -2721,7 +2721,7 @@
     "url": "https://pikaversum.ch/products/iron-bundle-071-066-sv4m-071-066"
   },
   "Pikaversum:15858950144374": {
-    "available": true,
+    "available": false,
     "title": "Brute Bonnet - 077/066 [SV4K - 077/066]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/brute-bonnet-077-066-sv4k-077-066"
@@ -4617,7 +4617,7 @@
     "url": "https://pikaversum.ch/products/iron-jugulis-078-066-sv4m-078-066"
   },
   "Pikaversum:15785780117878": {
-    "available": true,
+    "available": false,
     "title": "Joltik - 108/102 [SV7 - 108/102]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/joltik-108-102-sv7-108-102"
@@ -4971,7 +4971,7 @@
     "url": "https://pikaversum.ch/products/xerneas-089-083-m4-089-083"
   },
   "Pikaversum:15782953714038": {
-    "available": true,
+    "available": false,
     "title": "Shuckle - 064/063 [m1S - 064/063]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/shuckle-064-063-m1s-064-063"
@@ -4989,7 +4989,7 @@
     "url": "https://pikaversum.ch/products/spewpa-081-080-m3-081-080"
   },
   "Pikaversum:15782952305014": {
-    "available": true,
+    "available": false,
     "title": "Chespin - 084/083 [m4 - 084/083]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/chespin-084-083-m4-084-083"
@@ -6645,7 +6645,7 @@
     "url": "https://pikaversum.ch/products/mega-froslass-ex-224-193-m2a-high-class-pack-mega-dream-ex-665896"
   },
   "Pikaversum:15525651743094": {
-    "available": true,
+    "available": false,
     "title": "Ethan's Magcargo - 197/193 [M2a - 197/193]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/ethan-s-magcargo-197-193-m2a-high-class-pack-mega-dream-ex-665868"
@@ -8289,7 +8289,7 @@
     "url": "https://pikaversum.ch/products/shroodle-072-063-m1l-mega-brave-647181"
   },
   "Pikaversum:15352890065270": {
-    "available": true,
+    "available": false,
     "title": "Exeggutor - 066/063 [m1L - 066/063]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/exeggutor-066-063-m1l-mega-brave-647175"
@@ -22521,7 +22521,7 @@
     "url": "https://japhunter.ch/products/pokemon-mega-special-deck-set-mega-feraligatr-dragonite-gengar-japanese-edition"
   },
   "JapHunter:15461731270979": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Card Game MEGA M6a 30th Celebration Booster Pack | 6 Holo Cards | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-card-game-mega-m6a-30th-celebration-booster-pack-japanese-edition"
@@ -24591,7 +24591,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-fatale-flammen-booster"
   },
   "Pikaversum:16033523106166": {
-    "available": true,
+    "available": false,
     "title": "Pokémon-Sammelkartenspiel: Premium-Kollektion 30 Jahre: Ditto (Deutsch)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-sammelkartenspiel-premium-kollektion-30-jahre-ditto-deutsch"
@@ -24609,7 +24609,7 @@
     "url": "https://japhunter.ch/products/pokemon-sparkling-radiance-pikachu-ex-exclusive-gift-box-simplified-chinese-edition"
   },
   "PokeUri:16219882586492": {
-    "available": true,
+    "available": false,
     "title": "POKÉMON DISPLAY: AURA SEEKER",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-display-aura-seeker"
