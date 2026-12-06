@@ -1905,7 +1905,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-paldea-evolved-booster-pack"
   },
   "Cardmaniac:7520002441391": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Entwicklungen in Paldea Booster Box",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-entwicklungen-in-paldea-booster-box"
@@ -6399,8 +6399,8 @@
     "url": "https://pikaversum.ch/products/lucario-ex-sv07-stellar-crown-567308"
   },
   "Pikaversum:15557375263094": {
-    "available": false,
-    "title": "Ledian - 144/142 [SCR - 144/142]",
+    "available": true,
+    "title": "Ledian [SCR - 144/142]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/ledian-144-142-sv07-stellar-crown-567420"
   },
@@ -8187,7 +8187,7 @@
     "url": "https://pikaversum.ch/products/minccino-082-071-sv5k-wild-force-568416"
   },
   "Pikaversum:15353233178998": {
-    "available": false,
+    "available": true,
     "title": "Pinsir - 067/066 [SV5a - 067/066]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pinsir-067-066-sv5a-crimson-haze-566122"
@@ -14086,9 +14086,9 @@
   },
   "PokeAlp:15673576161611": {
     "available": true,
-    "title": "Pokémon Display Ninja Spinner (M4) | Booster Japonais",
+    "title": "Pokémon Ninja Spinner (M4) | Booster Japonais",
     "shop": "PokeAlp",
-    "url": "https://pokealp.ch/products/pokemon-display-ninja-spinner-m4-booster"
+    "url": "https://pokealp.ch/products/pokemon-ninja-spinner-m4-booster"
   },
   "PokeAlp:15661650182475": {
     "available": true,
@@ -22911,7 +22911,7 @@
     "url": "https://pikaversum.ch/products/mega-zeraora-ex-098-084-me05-pitch-black-704855"
   },
   "Pikaversum:15990013952374": {
-    "available": false,
+    "available": true,
     "title": "Primarina [PBL - 088/084]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/primarina-088-084-me05-pitch-black-704845"
@@ -22947,8 +22947,8 @@
     "url": "https://pikaversum.ch/products/crushing-hammer-me05-pitch-black-704862"
   },
   "Pikaversum:15989949104502": {
-    "available": false,
-    "title": "Rameidon-ex [PBL - 045/084]",
+    "available": true,
+    "title": "Rampardos ex [PBL - 045/084]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/rampardos-ex-045-084-me05-pitch-black-704802"
   },
@@ -24033,7 +24033,7 @@
     "url": "https://pikaversum.ch/products/lugia-vstar-secret-202-swsh12-202-195"
   },
   "Pikaversum:16004675305846": {
-    "available": false,
+    "available": true,
     "title": "Mega Slowbro ex [PBL - 031/084]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/mega-slowbro-ex-pbl-031-084"
@@ -25267,5 +25267,23 @@
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung (ME01) – Booster Display (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-display-de"
+  },
+  "Pikaversum:16064122388854": {
+    "available": true,
+    "title": "Bloodmoon Ursaluna ex - 084/066 [SV5a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/bloodmoon-ursaluna-ex-084-066-sv5a-084-066"
+  },
+  "Pikaversum:16064116195702": {
+    "available": true,
+    "title": "Talonflame ex [DLR - 088/103]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/talonflame-ex-088-103-dlr-088-103"
+  },
+  "Pikaversum:16064115999094": {
+    "available": true,
+    "title": "Mega Malamar ex [DLR - 069/103]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/mega-malamar-ex-069-103-dlr-069-103"
   }
 }
