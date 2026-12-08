@@ -2733,7 +2733,7 @@
     "url": "https://pikaversum.ch/products/helioptile-070-063-m1s-070-063"
   },
   "Pikaversum:15858949980534": {
-    "available": true,
+    "available": false,
     "title": "Ampharos - 088/083 [m4 - 088/083]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/ampharos-088-083-m4-088-083"
@@ -6015,7 +6015,7 @@
     "url": "https://pikaversum.ch/products/numel-027-217-quick-ball-me-ascended-heroes-676874"
   },
   "Pikaversum:15710652727670": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Gem Pack Vol. 4 Booster Box (CN)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-gem-pack-vol-4-booster-box-cn"
@@ -11943,7 +11943,7 @@
     "url": "https://japhunter.ch/products/pokemon-eevee-friends-gift-box-set-simplified-chinese-edition"
   },
   "JapHunter:15339566039363": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Eevee & Friends Exclusive Gift Box | Simplified Chinese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-eevee-friends-exclusive-gift-box-simplified-chinese-edition"
@@ -13017,7 +13017,7 @@
     "url": "https://japhunter.ch/products/pokemon-mega-brave-japanese-booster-pack"
   },
   "JapHunter:15010677424451": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Glory Of Team Rocket (SV10) Booster Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-glory-of-team-rocket-sv10-booster-japanese"
@@ -13059,7 +13059,7 @@
     "url": "https://japhunter.ch/products/pokemon-151-coin-set-special-edition-box-chn-random-pokemon"
   },
   "JapHunter:14984268939587": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Black Bolt & White Flare Card File Set (SV11b / SV11w)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/preorder-pokemon-tcg-black-bolt-white-flare-card-file-set-japanese-exclusive"
@@ -13161,7 +13161,7 @@
     "url": "https://japhunter.ch/products/battle-partner-booster-pack-sv9-japanese-edition"
   },
   "JapHunter:14887370391875": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Team Rocket Premium Collector’s Briefcase | Limited Edition Storage Case",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/team-rocket-premium-collector-s-briefcase"
@@ -15801,7 +15801,7 @@
     "url": "https://pokeuri.ch/products/acryl-rahmen-fur-psa-slab"
   },
   "PokeUri:8865115504927": {
-    "available": true,
+    "available": false,
     "title": "ACRYL CASE FÜR JAPANISCHE POKÉMON BOOSTERBOX",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/acryl-case-fur-japanische-pokemon-boosterbox"
@@ -21063,7 +21063,7 @@
     "url": "https://theuncommonshop.ch/product/dragon-ball-super-fusion-world-brightness-of-hope-fb11-booster-display/"
   },
   "JapHunter:15421763322179": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Magikarp AR #080/073 – Triplet Beat Japanese SV1a Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-magikarp-ar-080-073-triplet-beat-japanese-sv1a"
@@ -22509,7 +22509,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-bundle-30th-celebration-greninja-ex-box-mega-greninja-ex-premium-collection-franzosisch"
   },
   "JapHunter:15461121032515": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Bodoge Club – Are You Team Rocket? | Board Game for 4 to 6 Players | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-bodoge-club-are-you-team-rocket-board-game-japanese-edition"
@@ -22521,7 +22521,7 @@
     "url": "https://japhunter.ch/products/pokemon-mega-special-deck-set-mega-feraligatr-dragonite-gengar-japanese-edition"
   },
   "JapHunter:15461731270979": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Card Game MEGA M6a 30th Celebration Booster Pack | 6 Holo Cards | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-card-game-mega-m6a-30th-celebration-booster-pack-japanese-edition"
@@ -23181,7 +23181,7 @@
     "url": "https://boosterbox.ch/products/pokemon-mega-venusaur-ex-premium-collection-en"
   },
   "BoosterBox:15995870183798": {
-    "available": false,
+    "available": true,
     "title": "Pokémon 30th Celebration Ditto Premium Collection (8 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30th-celebration-ditto-premium-collection-en"
@@ -23200,7 +23200,7 @@
   },
   "BoosterBox:15997004874102": {
     "available": false,
-    "title": "Pokémon 30th Celebration Ultra Premium Collection Night (30 Packs)",
+    "title": "Pokémon 30th Celebration Ultra Premium Collection Night (Englisch, 30 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30th-celebration-ultra-premium-collection-night-en"
   },
@@ -24135,7 +24135,7 @@
     "url": "https://pokealp.ch/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-night-en"
   },
   "Mr. Packhouse:11079171473747": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Delta-Herrschaft (ME06) – Booster (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-delta-herrschaft-booster-de"
@@ -24585,7 +24585,7 @@
     "url": "https://pokealp.ch/products/pokemon-jeu-de-societe-es-tu-de-la-team-rocket-edition-japonaise"
   },
   "Mr. Packhouse:10628851040595": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Fatale Flammen (ME02) – Booster (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-fatale-flammen-booster"
@@ -24927,7 +24927,7 @@
     "url": "https://pokeuri.ch/products/pokemon-30th-celebration-ultra-premium-kollektion-nacht"
   },
   "PokeUri:16226719596924": {
-    "available": true,
+    "available": false,
     "title": "POKÉMON 30TH CELEBRATION ULTRA PREMIUM KOLLEKTION TAG",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pokemon-30th-celebration-ultra-premium-collection-tag"
@@ -25263,7 +25263,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-fatale-flammen-me02-booster-display-de"
   },
   "Mr. Packhouse:11197317382483": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung (ME01) – Booster Display (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-display-de"
@@ -25305,7 +25305,7 @@
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-brightness-of-hope-fb11-booster-japonais"
   },
   "PokeAlp:16263252083019": {
-    "available": true,
+    "available": false,
     "title": "Dragon Ball Fusion World Premium 2nd Anniversary Set | Édition Anglaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-premium-2nd-anniversary-set-edition-anglaise"
@@ -25315,5 +25315,23 @@
     "title": "Ultra Pro - Pokémon - Elite Series - Premium Zippered - 9-Pocket Pro-Binder",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/ultra-pro-pok-mon-elite-series-premium-zippered-9-pocket-pro-binder"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/dragon-ball-super-fusion-world-brightness-of-hope-fb11-booster-display-2/": {
+    "available": true,
+    "title": "Dragon Ball Super – Fusion World – Brightness of Hope (FB11) – Booster Display",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/dragon-ball-super-fusion-world-brightness-of-hope-fb11-booster-display-2/"
+  },
+  "JapHunter:15506942984515": {
+    "available": true,
+    "title": "Pokémon MEGA Aura Seeker (M7) Booster Pack | 5 Cards | Japanese Edition",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/pokemon-mega-aura-seeker-m7-booster-pack-japanese-edition"
+  },
+  "BoosterBox:16080661217654": {
+    "available": false,
+    "title": "Pokémon 30 Jahre Ultra-Premium-Kollektion Nacht (Deutsch, 30 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-30-jahre-ultra-premium-kollektion-nacht-de"
   }
 }
