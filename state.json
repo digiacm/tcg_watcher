@@ -14020,7 +14020,7 @@
   },
   "PokeAlp:15771451031883": {
     "available": true,
-    "title": "Pokémon 30th CELEBRATION (M6A) | Boîte Japonaise - 20 Boosters",
+    "title": "Pokémon 30th Celebration (M6a) | Boîte Japonaise | 20 Boosters",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/precommande-pokemon-30th-celebration-m6a-display-japonais-20-boosters"
   },
@@ -25329,9 +25329,33 @@
     "url": "https://japhunter.ch/products/pokemon-mega-aura-seeker-m7-booster-pack-japanese-edition"
   },
   "BoosterBox:16080661217654": {
-    "available": false,
+    "available": true,
     "title": "Pokémon 30 Jahre Ultra-Premium-Kollektion Nacht (Deutsch, 30 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30-jahre-ultra-premium-kollektion-nacht-de"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-base-set-jungle-pidgeot-ju008/": {
+    "available": true,
+    "title": "Pokémon - Base Set - Jungle - Pidgeot (JU008)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-base-set-jungle-pidgeot-ju008/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-mega-brave-mega-lucario-ex-m1l088/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - Mega Brave - Mega Lucario EX (m1L088)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-mega-brave-mega-lucario-ex-m1l088/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-scarlet-violet-temporal-forces-raging-bolt-ex-tef208/": {
+    "available": true,
+    "title": "Pokémon - Scarlet & Violet - Temporal Forces - Raging Bolt ex (TEF208)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-scarlet-violet-temporal-forces-raging-bolt-ex-tef208/"
+  },
+  "JapHunter:15507630588227": {
+    "available": true,
+    "title": "HORI Pokémon Pixel Art Shoulder Pouch for Nintendo Switch 2 | Pixel Green | Official Licensed",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/hori-pokemon-pixel-art-shoulder-pouch-nintendo-switch-2-pixel-green"
   }
 }
