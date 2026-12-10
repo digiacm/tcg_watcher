@@ -12879,7 +12879,7 @@
     "url": "https://japhunter.ch/products/pokemon-jcc-coffret-collection-poster-foudre-noire-flamme-blanche-ecarlate-et-violet-edition-fr"
   },
   "JapHunter:15049761259843": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Center Hiroshima “Hiroshima’s Pikachu” Japanese Special Box",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-center-hiroshima-hiroshima-s-pikachu-japanese-special-box"
@@ -13377,7 +13377,7 @@
     "url": "https://japhunter.ch/products/scarlet-ex-display-sv1s"
   },
   "JapHunter:14668550799683": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Triple Beat Booster sv1a",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/triple-beat-booster-sv1a"
@@ -25341,7 +25341,7 @@
     "url": "https://theuncommonshop.ch/product/pokemon-base-set-jungle-pidgeot-ju008/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-mega-brave-mega-lucario-ex-m1l088/": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Mega Evolution - Mega Brave - Mega Lucario EX (m1L088)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-mega-brave-mega-lucario-ex-m1l088/"
@@ -25363,5 +25363,47 @@
     "title": "Pokémon TCG – Aura Seeker Booster Box",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-aura-seeker-booster-box"
+  },
+  "PokeAlp:16260070474059": {
+    "available": true,
+    "title": "Pokémon Chasing Glory Together (CSV10C) | Booster Slim Chinois",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-chasing-glory-together-csv10c-booster-chinois"
+  },
+  "PokeAlp:16260070441291": {
+    "available": true,
+    "title": "Pokémon Terastal Gathering (CSV9.5C) | Booster Chinois",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-terastal-gathering-csv9-5c-booster-chinois"
+  },
+  "PokeAlp:16260068409675": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol.7 (CBB7C) | Booster Chinois",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-gem-pack-vol-7-cbb7c-booster-chinois"
+  },
+  "PokeAlp:16260068344139": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol.6 (CBB6C) | Booster Chinois",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-gem-pack-vol-6-cbb6c-booster-chinois"
+  },
+  "PokeAlp:16260068278603": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol.5 (CBB5C) | Booster Chinois",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-gem-pack-vol-5-cbb5c-booster-chinois"
+  },
+  "PokeAlp:16260068245835": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol.4 (CBB4C) | Booster Chinois",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-gem-pack-vol-4-cbb4c-booster-chinois"
+  },
+  "PokeAlp:16260068180299": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol.3 (CBB3C) | Booster Chinois",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-gem-pack-vol-3-cbb3c-booster-chinois"
   }
 }
