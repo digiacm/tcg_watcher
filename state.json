@@ -513,7 +513,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-collect-151-jigsaw-magnet-set"
   },
   "Cardmaniac:8414578213039": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Collect 151 Hope Coin Set",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-collect-151-hope-coin-set"
@@ -4311,7 +4311,7 @@
     "url": "https://pikaversum.ch/products/dream-ball-swsh07-146-203"
   },
   "Pikaversum:15796444201334": {
-    "available": true,
+    "available": false,
     "title": "Piloswine [PFL - 024/094]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/piloswine-pfl-024-094"
@@ -5259,7 +5259,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-mega-evolution-pitch-black-elite-trainer-box"
   },
   "Pikaversum:15773972988278": {
-    "available": true,
+    "available": false,
     "title": "Punk Helmet - 121/094 [PFL - 121/094]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/punk-helmet-121-094-pfl-121-094"
@@ -12861,7 +12861,7 @@
     "url": "https://japhunter.ch/products/pokemon-center-mega-symphonia-set-m1s-japanese-collector-box-gardevoir-edition"
   },
   "JapHunter:15056289890627": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Center MEGA Brave Set M1L | Japanese Limited Collector Box | Lucario Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/preorder-pokemon-center-mega-brave-set-m1l-japanese-limited-edition-collector-bo"
@@ -15591,7 +15591,7 @@
     "url": "https://pokeuri.ch/products/pokemon-lycanroc-ex-box"
   },
   "PokeUri:14895491350908": {
-    "available": true,
+    "available": false,
     "title": "DRAGON BALL SUPER FUSION WORLD FB04 DISPLAY -JP-",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/dragon-ball-super-fusion-world-fb04-display-jp"
@@ -20313,7 +20313,7 @@
     "url": "https://boosterbox.ch/products/pokemon-perfect-order-display-en"
   },
   "Zaibatsu:11226849935702": {
-    "available": true,
+    "available": false,
     "title": "Pokémon | 30th Celebration - 10x Booster Bundle Boxen | 02.10.26",
     "shop": "Zaibatsu",
     "url": "https://zaibatsu.ch/products/pokemon-30th-celebration-10x-booster-bundle-boxen-02-10-26"
@@ -23931,7 +23931,7 @@
     "url": "https://pikaversum.ch/products/maushold-125-128-30c-125-128"
   },
   "Pikaversum:16004702011766": {
-    "available": true,
+    "available": false,
     "title": "Dialga [30C - 103/128]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/dialga-30c-103-128"
@@ -24063,7 +24063,7 @@
     "url": "https://pikaversum.ch/products/darkrai-cresselia-legend-bottom-30c-100-102"
   },
   "Pikaversum:16004674224502": {
-    "available": true,
+    "available": false,
     "title": "Emcee's Hype [DLR - 128/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/emcee-s-hype-128-103-dlr-128-103"
@@ -24093,7 +24093,7 @@
     "url": "https://pikaversum.ch/products/heat-rotom-ex-023-103-dlr-023-103"
   },
   "Pikaversum:16004657774966": {
-    "available": true,
+    "available": false,
     "title": "Pokemon Catcher (German) [DLR - 129/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-catcher-dlr-129-103"
@@ -24741,7 +24741,7 @@
     "url": "https://pokealp.ch/products/pack-promo-illustration-contest-2024-pikachu-242-sv-p-scelle-edition-japonaise"
   },
   "Mr. Packhouse:10628812472659": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Gem Pack Vol. 2 (CBB2C) Booster Box – Vereinfachtes Chinesisch (CN)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-gem-pack-vol-2-cbb2c-box-ch"
@@ -25305,7 +25305,7 @@
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-brightness-of-hope-fb11-booster-japonais"
   },
   "PokeAlp:16263252083019": {
-    "available": false,
+    "available": true,
     "title": "Dragon Ball Fusion World Premium 2nd Anniversary Set | Édition Anglaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-premium-2nd-anniversary-set-edition-anglaise"
@@ -25405,5 +25405,11 @@
     "title": "Pokémon Gem Pack Vol.3 (CBB3C) | Booster Chinois",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-gem-pack-vol-3-cbb3c-booster-chinois"
+  },
+  "Cardmaniac:10420359332015": {
+    "available": true,
+    "title": "Pokémon TCG – Liga-Kampfdeck Mega-Quajutsu‑ex",
+    "shop": "Cardmaniac",
+    "url": "https://cardmaniac.ch/products/pokemon-tcg-liga-kampfdeck-mega-quajutsu-ex"
   }
 }
