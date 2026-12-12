@@ -2817,7 +2817,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-binder-collection"
   },
   "Pikaversum:15840211698038": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG: 30th Celebration Pokémon ex Tin",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-pokemon-ex-tin"
@@ -12663,7 +12663,7 @@
     "url": "https://japhunter.ch/products/pokemon-151c-set-3-gengar-surprise-booster-box-slim-chinese-edition-copie"
   },
   "JapHunter:15138216837443": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Black Bolt & White Flare SV11b SV11w Japanese Duo Booster Box Display",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/duo-box-black-bolt-amp-white-flare-sv11b-sv11w-japanese-booster-box"
@@ -12675,7 +12675,7 @@
     "url": "https://japhunter.ch/products/pokemon-duo-booster-paradox-rift-pineco-sinistea-promo-exclusive-coin-eng"
   },
   "JapHunter:15137140605251": {
-    "available": false,
+    "available": true,
     "title": "Mystery AR Booster PACK - 5x AR Cards per Pack (Japanese)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/mystery-ar-card-japanese"
@@ -12879,7 +12879,7 @@
     "url": "https://japhunter.ch/products/pokemon-jcc-coffret-collection-poster-foudre-noire-flamme-blanche-ecarlate-et-violet-edition-fr"
   },
   "JapHunter:15049761259843": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Center Hiroshima “Hiroshima’s Pikachu” Japanese Special Box",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-center-hiroshima-hiroshima-s-pikachu-japanese-special-box"
@@ -13641,7 +13641,7 @@
     "url": "https://pokealp.ch/products/pokemon-30th-anniversary-futuristic-gift-box-chinese"
   },
   "PokeAlp:15984729129291": {
-    "available": true,
+    "available": false,
     "title": "Pokémon MEGA 30th Celebration Booster Box Display (M6aF) | Édition Chinoise Traditionnelle",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-mega-30th-celebration-booster-display-m6af-traditional-chinese"
@@ -17703,7 +17703,7 @@
     "url": "https://ryu.land/products/pokemon-enhanced-2-pack-blister-electhor-artikodin-tyranocif-de-la-team-rocket-fr"
   },
   "RyuLand:15406552056138": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Enhanced 2-Pack Blister - Félicanis/Fortusimia/Favianos [FR]",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/pokemon-enhanced-2-pack-blister-felicanis-fortusimia-favianos-fr"
@@ -19905,7 +19905,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-tcg-scarlet-violet-shrouded-fable-tin-en"
   },
   "Mr. Packhouse:10326960505171": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Inferno X Booster Pack (JP)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-tcg-inferno-x-booster-pack-jp"
@@ -21561,7 +21561,7 @@
     "url": "https://pokealp.ch/products/pokemon-30th-celebration-binder-collection"
   },
   "Pikaversum:15927018160502": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG: Mega Evolution-Delta Reign Elite Trainer Box",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box"
@@ -21909,7 +21909,7 @@
     "url": "https://japhunter.ch/products/psa-10-pikachu-ar-173-165-pokemon-card-151-japanese-sv2a"
   },
   "JapHunter:15428323868995": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Misty's Psyduck AR #071/063 – Heat Wave Arena Japanese SV9a",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-mistys-psyduck-ar-071-063-heat-wave-arena-japanese-sv9a"
@@ -25155,7 +25155,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-de"
   },
   "Mr. Packhouse:11182268809555": {
-    "available": true,
+    "available": false,
     "title": "Pokémon JCC – Épée et Bouclier – Astres Radieux (EB10) – Booster (FR)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-astres-radieux-booster-fr"
@@ -25233,7 +25233,7 @@
     "url": "https://japhunter.ch/products/psa-10-arceus-v-promo-267-s-p-pokemon-legends-arceus-japanese"
   },
   "JapHunter:15505178919235": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Charizard CHR #187/184 – VMAX Climax (S8b) Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-charizard-chr-187-184-vmax-climax-s8b-japanese"
@@ -25305,7 +25305,7 @@
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-brightness-of-hope-fb11-booster-japonais"
   },
   "PokeAlp:16263252083019": {
-    "available": true,
+    "available": false,
     "title": "Dragon Ball Fusion World Premium 2nd Anniversary Set | Édition Anglaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-premium-2nd-anniversary-set-edition-anglaise"
@@ -25417,5 +25417,23 @@
     "title": "Pokémon TCG: Valentine's Box",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-valentines-box"
+  },
+  "PokeAlp:16282942210379": {
+    "available": true,
+    "title": "Pokémon Méga-Évolution Chaos Ascendant (ME04) | Display Français 36 Boosters",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-chaos-ascendant-me04-display-francais-36-boosters"
+  },
+  "RyuLand:16040611545418": {
+    "available": true,
+    "title": "[Box Break] Pokémon - 30th - 30th Celebration - Booster [JP]",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/box-break-pok-mon-30th-30th-celebration-booster-jp"
+  },
+  "Mr. Packhouse:11182268547411": {
+    "available": true,
+    "title": "Pokémon TCG – Mega Greninja ex League Battle Deck (EN)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-mega-greninja-ex-league-battle-deck-en"
   }
 }
