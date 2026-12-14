@@ -585,7 +585,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-gem-pack-vol-2-booster-box"
   },
   "Cardmaniac:8334438662319": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Fatale Flammen Boosterbundle",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-fatale-flammen-boosterbundle"
@@ -2385,7 +2385,7 @@
     "url": "https://pikaversum.ch/products/prism-tower-080-086-cri-080-086"
   },
   "Pikaversum:15869099442550": {
-    "available": true,
+    "available": false,
     "title": "Beldum [CRI - 059/086]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/beldum-cri-059-086"
@@ -2409,13 +2409,13 @@
     "url": "https://pikaversum.ch/products/skrelp-cri-058-086"
   },
   "Pikaversum:15869098688886": {
-    "available": true,
+    "available": false,
     "title": "Xerneas [CRI - 042/086]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/xerneas-042-086-cri-042-086"
   },
   "Pikaversum:15869098525046": {
-    "available": true,
+    "available": false,
     "title": "Chesnaught [CRI - 007/086]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/chesnaught-cri-007-086"
@@ -2637,7 +2637,7 @@
     "url": "https://pikaversum.ch/products/fennekin-080-mep-080"
   },
   "Pikaversum:15863717888374": {
-    "available": true,
+    "available": false,
     "title": "Mega Pyroar ex [CRI - 015/086]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/mega-pyroar-ex-015-086-cri-015-086"
@@ -2853,7 +2853,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-tin-box-pokeball-2024-en"
   },
   "Pikaversum:15113262039414": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG: Scarlet & Violet—Prismatic Evolutions Super-Premium Collection",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-super-premium-collection"
@@ -3963,7 +3963,7 @@
     "url": "https://pikaversum.ch/products/panpour-blk-017-086"
   },
   "Pikaversum:15798257680758": {
-    "available": true,
+    "available": false,
     "title": "Haxorus (Master Ball Pattern) [BLK - 070/086]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/haxorus-master-ball-pattern-blk-070-086"
@@ -4083,7 +4083,7 @@
     "url": "https://pikaversum.ch/products/seviper-swsh06-102-198"
   },
   "Pikaversum:15797069054326": {
-    "available": true,
+    "available": false,
     "title": "Zoroark [SWSH07 - 103/203]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/zoroark-swsh07-103-203"
@@ -4353,7 +4353,7 @@
     "url": "https://pikaversum.ch/products/xerneas-clb-012-025"
   },
   "Pikaversum:15796443742582": {
-    "available": true,
+    "available": false,
     "title": "Capacious Bucket [SWSH02 - 156/192]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/capacious-bucket-swsh02-156-192"
@@ -5703,7 +5703,7 @@
     "url": "https://pikaversum.ch/products/xerneas-091-086-cri-091-086"
   },
   "Pikaversum:15769872433526": {
-    "available": true,
+    "available": false,
     "title": "Mega Greninja ex [CRI - 022/086]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/mega-greninja-ex-022-086-cri-022-086"
@@ -6177,13 +6177,13 @@
     "url": "https://pikaversum.ch/products/counter-gain-259-217-me-ascended-heroes-676071"
   },
   "Pikaversum:15630803763574": {
-    "available": true,
+    "available": false,
     "title": "Stunfisk ex [ASC - 252/217]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/stunfisk-ex-252-217-me-ascended-heroes-676064"
   },
   "Pikaversum:15630803075446": {
-    "available": true,
+    "available": false,
     "title": "Team Rocket's Nidoking ex [DRI - 119/182]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/team-rocket-s-nidoking-ex-119-182-sv10-destined-rivals-632927"
@@ -6351,7 +6351,7 @@
     "url": "https://pikaversum.ch/products/erika-s-tangela-218-217-me-ascended-heroes-676030"
   },
   "Pikaversum:15576789844342": {
-    "available": true,
+    "available": false,
     "title": "Heliolisk [ASC - 229/217]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/heliolisk-229-217-me-ascended-heroes-676041"
@@ -6399,7 +6399,7 @@
     "url": "https://pikaversum.ch/products/lucario-ex-sv07-stellar-crown-567308"
   },
   "Pikaversum:15557375263094": {
-    "available": true,
+    "available": false,
     "title": "Ledian [SCR - 144/142]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/ledian-144-142-sv07-stellar-crown-567420"
@@ -12153,7 +12153,7 @@
     "url": "https://japhunter.ch/products/dragon-ball-super-divers-advanced-pack-40th-anniversary-edition-booster-box-jp"
   },
   "JapHunter:15268901486915": {
-    "available": false,
+    "available": true,
     "title": "Dragon Ball Visual Adventure Premium Set Vol.1 – Complete Collector Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/dragon-ball-visual-adventure-premium-set-vol-1-complete-collector-edition-march-2026-release"
@@ -12519,7 +12519,7 @@
     "url": "https://japhunter.ch/products/pokemon-glory-of-team-rocket-sv10-booster-japanese-copie"
   },
   "JapHunter:15163501510979": {
-    "available": true,
+    "available": false,
     "title": "Pokémon \"Tamagotchi\" Poké Nade Monster Ball (Japanese)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/preorder-pokemon-tamagotchi-style-poke-nade-monster-ball-japanese-edition-digital-pet-device-sealed"
@@ -12759,7 +12759,7 @@
     "url": "https://japhunter.ch/products/pokemon-mega-starter-deck-diancie-ex-japanese-edition"
   },
   "JapHunter:15074129641795": {
-    "available": true,
+    "available": false,
     "title": "Pikachu 020/M-P – 2025 McDonald’s Promo Pokémon Card (Japanese) | Single Card",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pikachu-020-m-p-2025-mcdonald-s-promo-pokemon-card-japanese-single-card"
@@ -12891,7 +12891,7 @@
     "url": "https://japhunter.ch/products/pokemon-tohoku-japanese-special-box"
   },
   "JapHunter:15049762767171": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Center Fukuoka “Fukuoka’s Pikachu” Japanese Special Box",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-center-fukuoka-fukuoka-s-pikachu-japanese-special-box"
@@ -14211,8 +14211,8 @@
     "url": "https://pokeuri.ch/products/pre-order-pokemon-30-celebrations-ex-box-de"
   },
   "PokeUri:16088439816572": {
-    "available": false,
-    "title": "PRE-ORDER: POKÉMON TIN 30TH CELEBRATIONS -DE-",
+    "available": true,
+    "title": "POKÉMON TIN 30TH CELEBRATIONS -DE-",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-tin-30th-celebrations-de"
   },
@@ -14307,7 +14307,7 @@
     "url": "https://pokeuri.ch/products/pre-order-pokemon-etb-30th-celebration-fr"
   },
   "PokeUri:16088411996540": {
-    "available": false,
+    "available": true,
     "title": "POKÉMON ETB: 30TH CELEBRATION -EN-",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-etb-30th-celebration"
@@ -20877,7 +20877,7 @@
     "url": "https://pokeuri.ch/products/pre-order-pokemon-boosterbundle-30th-celebration-de"
   },
   "PokeUri:16126259462524": {
-    "available": false,
+    "available": true,
     "title": "POKÉMON BOOSTERBUNDLE 30TH CELEBRATION -EN-",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pokemon-boosterbundle-30th-celebration-en"
@@ -22419,7 +22419,7 @@
     "url": "https://pikaversum.ch/products/team-rocket-s-raticate-202-182-sv10-destined-rivals-633002"
   },
   "Pikaversum:15970936881526": {
-    "available": true,
+    "available": false,
     "title": "Levincia [DRI - 244/182]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/levincia-sv10-destined-rivals-633044"
@@ -22587,7 +22587,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-gem-pack-vol-7-cbb7c-booster-box-simplified-chinese"
   },
   "JapHunter:15466779345219": {
-    "available": false,
+    "available": true,
     "title": "Dragon Ball Super Divers – 9-Pocket Binder Set DRAGON BALL 40th Anniversary Edition | 7 Exclusive Cards | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/dragon-ball-super-divers-9-pocket-binder-set-40th-anniversary-edition-japanese"
@@ -23865,7 +23865,7 @@
     "url": "https://pikaversum.ch/products/sharpedo-dlr-062-103"
   },
   "Pikaversum:16004702667126": {
-    "available": true,
+    "available": false,
     "title": "Zacian [30C - 106/128]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/zacian-30c-106-128"
@@ -24855,7 +24855,7 @@
     "url": "https://pikaversum.ch/products/kyogre-117-mep-117"
   },
   "Pikaversum:16045433520502": {
-    "available": true,
+    "available": false,
     "title": "Team Rocket's Orbeetle [DRI - 198/182]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/team-rocket-s-orbeetle-198-182-dri-198-182"
@@ -24873,7 +24873,7 @@
     "url": "https://pikaversum.ch/products/team-rocket-s-persian-ex-150-182-dri-150-182"
   },
   "Pikaversum:16045433291126": {
-    "available": true,
+    "available": false,
     "title": "Iono's Bellibolt ex [JTG - 053/159]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/iono-s-bellibolt-ex-053-159-jtg-053-159"
@@ -24885,7 +24885,7 @@
     "url": "https://pikaversum.ch/products/mega-charizard-x-ex-023-mep-023"
   },
   "Pikaversum:16045433160054": {
-    "available": true,
+    "available": false,
     "title": "Oricorio ex [MEP - 024]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/oricorio-ex-024-mep-024"
@@ -25495,5 +25495,23 @@
     "title": "Pokémon Erhabene Helden ex-Kollektion Mega-Flambirex-ex (Deutsch, 4 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-erhabene-helden-ex-kollektion-mega-flambirex-de"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-pitch-black-me05-elite-trainer-box-pokemon-center-edition/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution- Pitch Black (ME05) – Elite Trainer Box – Pokémon Center Edition",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-pitch-black-me05-elite-trainer-box-pokemon-center-edition/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/dragon-ball-super-fusion-world-fb13-booster-display/": {
+    "available": true,
+    "title": "Dragon Ball Super – Fusion World – FB13 – Booster Display",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/dragon-ball-super-fusion-world-fb13-booster-display/"
+  },
+  "PokeAlp:16234575233355": {
+    "available": true,
+    "title": "Dragon Ball Fusion World Story Booster 02 [ST02] Booster Box (Display) | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/dragon-ball-fusion-world-story-booster-02-st02-booster-box-display-edition-japonaise"
   }
 }
