@@ -10875,7 +10875,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-mask-of-change-jpn"
   },
   "Pikaversum:8048954704008": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Ancient Roar Booster Box (JPN)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-ancient-roar-booster-box-jpn"
@@ -12759,7 +12759,7 @@
     "url": "https://japhunter.ch/products/pokemon-mega-starter-deck-diancie-ex-japanese-edition"
   },
   "JapHunter:15074129641795": {
-    "available": false,
+    "available": true,
     "title": "Pikachu 020/M-P – 2025 McDonald’s Promo Pokémon Card (Japanese) | Single Card",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pikachu-020-m-p-2025-mcdonald-s-promo-pokemon-card-japanese-single-card"
@@ -14145,7 +14145,7 @@
     "url": "https://pokealp.ch/products/mega-symphonia-japanese-pokemon-card"
   },
   "PokeAlp:15562337714507": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 151 (sv2a) | Boîte Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-cards-151"
@@ -14205,13 +14205,13 @@
     "url": "https://pokeuri.ch/products/pokemon-prismatic-evolutions-ultra-premium-collection-de"
   },
   "PokeUri:16088440766844": {
-    "available": true,
+    "available": false,
     "title": "POKÉMON 30 CELEBRATIONS EX BOX -DE-",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-30-celebrations-ex-box-de"
   },
   "PokeUri:16088439816572": {
-    "available": true,
+    "available": false,
     "title": "POKÉMON TIN 30TH CELEBRATIONS -DE-",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-tin-30th-celebrations-de"
@@ -14224,7 +14224,7 @@
   },
   "PokeUri:16088438210940": {
     "available": true,
-    "title": "PRE-ORDER: POKÉMON TECH-STICKER COLLECTION 30TH CELEBRATIONS -DE-",
+    "title": "POKÉMON TECH-STICKER COLLECTION 30TH CELEBRATIONS -DE-",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-tech-sticker-collection-30th-celebrations-de"
   },
@@ -21207,7 +21207,7 @@
     "url": "https://japhunter.ch/products/psa-10-greninja-ex-sar-090-066-crimson-haze-japanese-sv5a"
   },
   "JapHunter:15430916669763": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Fukuoka's Pikachu #289/SV-P – Pokémon Center Fukuoka Japanese Promo",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-fukuokas-pikachu-289-sv-p-pokemon-center-fukuoka-japanese-promo"
@@ -22587,7 +22587,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-gem-pack-vol-7-cbb7c-booster-box-simplified-chinese"
   },
   "JapHunter:15466779345219": {
-    "available": true,
+    "available": false,
     "title": "Dragon Ball Super Divers – 9-Pocket Binder Set DRAGON BALL 40th Anniversary Edition | 7 Exclusive Cards | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/dragon-ball-super-divers-9-pocket-binder-set-40th-anniversary-edition-japanese"
@@ -24309,7 +24309,7 @@
     "url": "https://pikaversum.ch/products/pokemon-30th-celebration-card-set-27-starter-promos-jpn"
   },
   "Pikaversum:16013143245174": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG Aura Seeker Booster Box (M7) / JPN",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-aura-seeker-booster-box-m7-jpn"
@@ -24609,7 +24609,7 @@
     "url": "https://japhunter.ch/products/pokemon-sparkling-radiance-pikachu-ex-exclusive-gift-box-simplified-chinese-edition"
   },
   "PokeUri:16219882586492": {
-    "available": false,
+    "available": true,
     "title": "POKÉMON DISPLAY: AURA SEEKER",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-display-aura-seeker"
@@ -25041,7 +25041,7 @@
     "url": "https://japhunter.ch/products/pokemon-ar-cards-mega-aura-seeker-m7-japanese"
   },
   "RyuLand:16053568569674": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - 30th - 30th Celebration - Booster Bundle",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/pok-mon-30th-30th-celebration-booster-bundle"
@@ -25209,7 +25209,7 @@
     "url": "https://detsuki.ch/products/pokemon-30th-celebration-poster-collection"
   },
   "JapHunter:15505179541827": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Charizard VMAX SSR #308/190 – Shiny Star V (S4a) Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-charizard-vmax-ssr-308-190-shiny-star-v-s4a-japanese"
@@ -25513,5 +25513,29 @@
     "title": "Dragon Ball Fusion World Story Booster 02 [ST02] Booster Box (Display) | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-story-booster-02-st02-booster-box-display-edition-japonaise"
+  },
+  "PokeAlp:16297779560779": {
+    "available": true,
+    "title": "Pokémon 151 (sv2a) | Booster Japonais",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-151-sv2a-booster-japonais"
+  },
+  "Mr. Packhouse:11205066096979": {
+    "available": true,
+    "title": "Pokémon TCG League Challenge 22.12.2026 – Turnier-Eintritt",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-league-challenge-22-12-2026-turnier-eintritt"
+  },
+  "Mr. Packhouse:15622086132051": {
+    "available": true,
+    "title": "Pokémon TCG League Challenge 19.01.2027 – Turnier-Eintritt",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-league-challenge-19-01-2027-turnier-eintritt"
+  },
+  "Mr. Packhouse:15622190235987": {
+    "available": true,
+    "title": "Pokémon TCG League Challenge 23.02.2027 – Turnier-Eintritt",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-league-challenge-23-02-2027-turnier-eintritt"
   }
 }
