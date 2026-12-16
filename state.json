@@ -75,7 +75,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-ordner-kollektion-30-jahre"
   },
   "Cardmaniac:8685435289775": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG – Top-Trainer-Box 30 Jahre",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-top-trainer-box-30-jahre"
@@ -20931,7 +20931,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-mini-tin-box-30-jahre"
   },
   "Cardmaniac:10314754228399": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Boosterbundle 30 Jahre",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-boosterbundle-3o-jahre"
@@ -21183,7 +21183,7 @@
     "url": "https://boosterbox.ch/products/pokemon-greninja-ex-kingdra-ex-special-collection-en"
   },
   "PokeAlp:16050915934539": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 30th Celebration (M6a) | Booster Chinois",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-30th-celebration-m6a-booster-chinois"
@@ -24693,7 +24693,7 @@
     "url": "https://theuncommonshop.ch/product/dragon-ball-super-ultra-bout-series-set-2-bt29-booster-display/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/dragon-ball-super-carddass-premium-edition-dx-set-en/": {
-    "available": true,
+    "available": false,
     "title": "328250 Dragon Ball Super Carddass Premium Edition DX Set EN",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/dragon-ball-super-carddass-premium-edition-dx-set-en/"
@@ -25107,7 +25107,7 @@
     "url": "https://cardmaniac.ch/products/dragon-ball-super-card-game-chromatic-ascension-booster-display-ultra-bout-series-05-dbs-b32"
   },
   "PokeAlp:16250841596235": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Coffret Cadeau Pikachu-ex Sparkling Radiance | 21 Boosters + Promo | Édition Chinoise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-coffret-cadeau-pikachu-ex-sparkling-radiance-21-boosters-chinois"
@@ -25741,5 +25741,47 @@
     "title": "Pokémon Gem Pack Vol. 7 (CBB7C) Booster – Vereinfachtes Chinesisch (CN)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-gem-pack-vol-7-cbb7c-booster-cn"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-base-set-bulbasaur-bs044/": {
+    "available": true,
+    "title": "Pokémon – Base Set – Bulbasaur (BS044)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-base-set-bulbasaur-bs044/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-fossil-muk-fo013/": {
+    "available": true,
+    "title": "Pokémon – Fossil – Muk (FO013)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-fossil-muk-fo013/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-erikas-jigglypuff-30cgc069/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution – 30th Classic Collection – Erikas Jigglypuff (30CGC069)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-erikas-jigglypuff-30cgc069/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-fuecoco-ex-30c015/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - 30th Classic Collection - Fuecoco ex (30C015)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-fuecoco-ex-30c015/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-salamence-ex-30c109/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - 30th Classic Collection - Salamence ex (30C109)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-salamence-ex-30c109/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-zapdos-30c133/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - 30th Classic Collection - Zapdos (30C133)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-zapdos-30c133/"
+  },
+  "Mr. Packhouse:11203247505747": {
+    "available": true,
+    "title": "Dragon Ball Super Card Game Fusion World – Reach the God FB12 Booster Display (EN)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/dragon-ball-super-fusion-world-fb12-reach-the-god-booster-display-en"
   }
 }
