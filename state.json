@@ -27,19 +27,19 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-2-pack-blister-30-jahre"
   },
   "Cardmaniac:8686144520367": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Alola-Kokowei",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-alola-kokowei"
   },
   "Cardmaniac:8686140424367": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Lucario",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-lucario"
   },
   "Cardmaniac:8686136623279": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG – Poster-Kollektion 30 Jahre",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-poster-k0llektion-30-jahre"
@@ -2577,7 +2577,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-mini-tin-display-10-mini-tins"
   },
   "Pikaversum:15867144110454": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG: 30th Celebration Booster Bundle",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-booster-bundle"
@@ -2883,7 +2883,7 @@
     "url": "https://pikaversum.ch/products/fomantis-085-084-pbl-085-084"
   },
   "Pikaversum:15826587746678": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG Storm Emeralda Booster Box (M6) JPN",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-storm-emeralda-booster-box-m6-jpn"
@@ -11523,7 +11523,7 @@
     "url": "https://japhunter.ch/products/pokemon-ar-cards-storm-emeralda-m6-japanese"
   },
   "JapHunter:15402849009987": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Mega Forces Tin (FR) – Mega Dragonite ex, Mega Zeraora ex & Mega Darkrai ex",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-tcg-mega-puissances-tin-fr"
@@ -12159,7 +12159,7 @@
     "url": "https://japhunter.ch/products/dragon-ball-visual-adventure-premium-set-vol-1-complete-collector-edition-march-2026-release"
   },
   "JapHunter:15264638206275": {
-    "available": true,
+    "available": false,
     "title": "Premium 360-Card Binder Zip Binder for TCG Cards (9-Pocket)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/premium-360-card-binder-zip-binder-for-tcg-cards-9-pocket"
@@ -12891,7 +12891,7 @@
     "url": "https://japhunter.ch/products/pokemon-tohoku-japanese-special-box"
   },
   "JapHunter:15049762767171": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Center Fukuoka “Fukuoka’s Pikachu” Japanese Special Box",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-center-fukuoka-fukuoka-s-pikachu-japanese-special-box"
@@ -13821,7 +13821,7 @@
     "url": "https://pokealp.ch/products/pikachu-ex-sar-234-193-m2a-mega-dream-ex-psa-10-gem-mint-edition-japonaise"
   },
   "PokeAlp:15892272283979": {
-    "available": true,
+    "available": false,
     "title": "Psyduck (Koduck) AR 199/193 | M2a Mega Dream ex | PSA 10 Gem Mint | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/psyduck-koduck-ar-199-193-m2a-mega-dream-ex-psa-10-gem-mint-edition-japonaise"
@@ -17391,7 +17391,7 @@
     "url": "https://ryu.land/products/pok-mon-me04-mega-evolution-chaos-rising-booster-bundle"
   },
   "RyuLand:15302097273162": {
-    "available": true,
+    "available": false,
     "title": "[Box Break] Pokémon - M2a - Mega Evolutions - Mega Dream EX - Booster [JP]",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/box-break-pokemon-m2a-mega-evolutions-mega-dream-ex-booster-jp"
@@ -17847,7 +17847,7 @@
     "url": "https://ryu.land/products/pokemon-eeeveelution-advanced-gift-boxes-2-0-cn"
   },
   "RyuLand:15230740693322": {
-    "available": true,
+    "available": false,
     "title": "[Box Break] Pokémon - CBB3C - Gem Pack Vol.3 - Booster [CN]",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/box-break-pokemon-cbb3c-gem-pack-vol-3-booster-cn"
@@ -19953,7 +19953,7 @@
     "url": "https://boosterbox.ch/products/pokemon-30th-celebration-ultra-premium-collection-day-en"
   },
   "BoosterBox:15877581275510": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 30th Celebration Booster Bundle (6 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30th-celebration-bundle-en"
@@ -20097,7 +20097,7 @@
     "url": "https://boosterbox.ch/products/pokemon-bundle-ascended-heroes-tin-mega-zygarde-en"
   },
   "BoosterBox:15826351686006": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Mega Charizard X ex Tin (4 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-mega-charizard-x-ex-tin-en"
@@ -20925,13 +20925,13 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-gem-pack-vol-6-booster-display-chinesisch"
   },
   "Cardmaniac:10314782507183": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG – Mini-Tin-Box 30 Jahre",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-mini-tin-box-30-jahre"
   },
   "Cardmaniac:10314754228399": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG – Boosterbundle 30 Jahre",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-boosterbundle-3o-jahre"
@@ -23181,7 +23181,7 @@
     "url": "https://boosterbox.ch/products/pokemon-mega-venusaur-ex-premium-collection-en"
   },
   "BoosterBox:15995870183798": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 30th Celebration Ditto Premium Collection (8 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30th-celebration-ditto-premium-collection-en"
@@ -23229,7 +23229,7 @@
     "url": "https://japhunter.ch/products/psa-10-charmander-ar-168-165-pokemon-card-151-sv2a-japanese"
   },
   "JapHunter:15477682929987": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Psyduck AR #175/165 – Pokémon Card 151 (SV2a) Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-psyduck-ar-175-165-pokemon-card-151-sv2a-japanese"
@@ -24963,7 +24963,7 @@
     "url": "https://ryu.land/products/pok-mon-m7-mega-evolution-aura-seeker-booster-jp"
   },
   "RyuLand:16268569051466": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - M7 - Mega Evolution - Aura Seeker - Booster Box [JP]",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/pok-mon-m7-mega-evolution-aura-seeker-booster-box-jp"
@@ -25425,7 +25425,7 @@
     "url": "https://pokealp.ch/products/pokemon-chaos-ascendant-me04-display-francais-36-boosters"
   },
   "RyuLand:16040611545418": {
-    "available": true,
+    "available": false,
     "title": "[Box Break] Pokémon - 30th - 30th Celebration - Booster [JP]",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/box-break-pok-mon-30th-30th-celebration-booster-jp"
@@ -25537,5 +25537,65 @@
     "title": "Pokémon TCG League Challenge 23.02.2027 – Turnier-Eintritt",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-league-challenge-23-02-2027-turnier-eintritt"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-ex-battle-deck-q1-2027/": {
+    "available": true,
+    "title": "Pokémon – ex Battle Deck – Q1 2027",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-ex-battle-deck-q1-2027/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/dragon-ball-super-fusion-world-another-world-fb14-booster-display/": {
+    "available": true,
+    "title": "Dragon Ball Super – Fusion World – Another World (FB14) – Booster Display",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/dragon-ball-super-fusion-world-another-world-fb14-booster-display/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/dragon-ball-super-fusion-world-ex-fs15-starter-deck/": {
+    "available": true,
+    "title": "Dragon Ball Super – Fusion World EX (FS15) – Starter Deck",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/dragon-ball-super-fusion-world-ex-fs15-starter-deck/"
+  },
+  "RyuLand:16360252277066": {
+    "available": true,
+    "title": "Pokémon - Mega Greninja EX - League Battle Deck",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/pok-mon-mega-greninja-ex-league-battle-deck"
+  },
+  "RyuLand:16357112152394": {
+    "available": true,
+    "title": "Ultra Pro - Pokémon - Mew - Holofoil Playmat",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/ultra-pro-pok-mon-mew-holofoil-playmat"
+  },
+  "RyuLand:16356995924298": {
+    "available": true,
+    "title": "Ultra Pro - Pokémon - Lillie and Clefairy - Playmat",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/ultra-pro-pok-mon-lillie-and-clefairy-playmat"
+  },
+  "RyuLand:16356995531082": {
+    "available": true,
+    "title": "Ultra Pro - Pokémon - Lillie and Clefairy - Deck Box",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/ultra-pro-pok-mon-lillie-and-clefairy-deck-box"
+  },
+  "RyuLand:16356995006794": {
+    "available": true,
+    "title": "Ultra Pro - Pokémon - Lillie and Clefairy - 2\" Album",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/ultra-pro-pok-mon-lillie-and-clefairy-2-album"
+  },
+  "RyuLand:16356994515274": {
+    "available": true,
+    "title": "Ultra Pro - Pokémon - Lillie and Clefairy - 4-Pocket Portfolio",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/ultra-pro-pok-mon-lillie-and-clefairy-4-pocket-portfolio"
+  },
+  "RyuLand:16356993728842": {
+    "available": true,
+    "title": "Ultra Pro - Pokémon - Lillie and Clefairy - 9-Pocket Portfolio",
+    "shop": "RyuLand",
+    "url": "https://ryu.land/products/ultra-pro-pok-mon-lillie-and-clefairy-9-pocket-portfolio"
   }
 }
