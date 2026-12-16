@@ -2577,7 +2577,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-mini-tin-display-10-mini-tins"
   },
   "Pikaversum:15867144110454": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG: 30th Celebration Booster Bundle",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-booster-bundle"
@@ -11433,7 +11433,7 @@
     "url": "https://japhunter.ch/products/psa-10-m-rayquaza-ex-024-025-25th-anniversary-promo-japanese-s8a-p"
   },
   "JapHunter:15403574264131": {
-    "available": false,
+    "available": true,
     "title": "Pokémon MEGA – 30th CELEBRATION Booster Box Display (30THC) | Simplified Chinese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-mega-30th-celebration-booster-box-display-m6af-traditional-chinese-edition"
@@ -11943,7 +11943,7 @@
     "url": "https://japhunter.ch/products/pokemon-eevee-friends-gift-box-set-simplified-chinese-edition"
   },
   "JapHunter:15339566039363": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Eevee & Friends Exclusive Gift Box | Simplified Chinese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-eevee-friends-exclusive-gift-box-simplified-chinese-edition"
@@ -13059,7 +13059,7 @@
     "url": "https://japhunter.ch/products/pokemon-151-coin-set-special-edition-box-chn-random-pokemon"
   },
   "JapHunter:14984268939587": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Black Bolt & White Flare Card File Set (SV11b / SV11w)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/preorder-pokemon-tcg-black-bolt-white-flare-card-file-set-japanese-exclusive"
@@ -13359,7 +13359,7 @@
     "url": "https://japhunter.ch/products/night-wanderer-booster-sv6a"
   },
   "JapHunter:14668907544899": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Night Wanderer sv6a Japanese Booster Box Display",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/night-wanderer-display-sv6a"
@@ -13449,19 +13449,19 @@
     "url": "https://japhunter.ch/products/wild-force-display-sv5k-copie"
   },
   "JapHunter:9605002953027": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Wild Force sv5K Japanese Booster Box Display",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/wild-force-display-sv5k"
   },
   "JapHunter:9602122580291": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Super Electric Breaker sv8 Japanese Booster Box Display",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/super-electric-breaker-display-sv8"
   },
   "JapHunter:9601113227587": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Stellar Miracle sv7 Japanese Booster Box Display",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/stellar-miracle-sv7"
@@ -22605,7 +22605,7 @@
     "url": "https://japhunter.ch/products/pokemon-white-flare-csv10-6c-booster-box-slim-jumbo-simplified-chinese"
   },
   "JapHunter:15466784751939": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Black Bolt CSV10.5C Booster Box | Slim or Jumbo | Simplified Chinese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-black-bolt-csv10-5c-booster-box-slim-jumbo-simplified-chinese"
@@ -24585,7 +24585,7 @@
     "url": "https://pokealp.ch/products/pokemon-jeu-de-societe-es-tu-de-la-team-rocket-edition-japonaise"
   },
   "Mr. Packhouse:10628851040595": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Fatale Flammen (ME02) – Booster (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-fatale-flammen-booster"
@@ -24747,7 +24747,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-gem-pack-vol-2-cbb2c-box-ch"
   },
   "Mr. Packhouse:11161896943955": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Gem Pack Vol. 7 (CBB7C) Booster Box – Vereinfachtes Chinesisch (CN)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-gem-pack-vol-7-cbb7c-booster-box-cn"
@@ -24999,7 +24999,7 @@
     "url": "https://ryu.land/products/pok-mon-pok-mon-day-2027-collection"
   },
   "PokeAlp:16230278103371": {
-    "available": false,
+    "available": true,
     "title": "Pokémon SR / SAR / MUR Set Aura Seeker [M7] (JP)",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-sr-sar-mur-set-aura-seeker-m7-jp"
@@ -25149,13 +25149,13 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-fatale-flammen-booster-bundle-de"
   },
   "Mr. Packhouse:11182268744019": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung (ME01) – Booster (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-de"
   },
   "Mr. Packhouse:11182268809555": {
-    "available": false,
+    "available": true,
     "title": "Pokémon JCC – Épée et Bouclier – Astres Radieux (EB10) – Booster (FR)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-astres-radieux-booster-fr"
@@ -25179,7 +25179,7 @@
     "url": "https://detsuki.ch/products/pokemon-30th-celebration-battle-deck"
   },
   "Detsuki:15924779188568": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 30th Celebration Tech Sticker Collection Set",
     "shop": "Detsuki",
     "url": "https://detsuki.ch/products/pokemon-30th-celebration-tech-sticker-collection"
@@ -25263,7 +25263,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-fatale-flammen-me02-booster-display-de"
   },
   "Mr. Packhouse:11197317382483": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung (ME01) – Booster Display (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-display-de"
@@ -25597,5 +25597,149 @@
     "title": "Ultra Pro - Pokémon - Lillie and Clefairy - 9-Pocket Portfolio",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/ultra-pro-pok-mon-lillie-and-clefairy-9-pocket-portfolio"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-celebration-greninja-ex-30thc125/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution – 30th Celebration – Greninja EX (30thC125)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-celebration-greninja-ex-30thc125/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-celebration-salamence-ex-30thc133/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution – 30th Celebration – Salamence EX (30thC133)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-celebration-salamence-ex-30thc133/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-celebration-sylveon-ex-30thc130/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution – 30th Celebration – Sylveon EX (30thC130)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-celebration-sylveon-ex-30thc130/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-alolan-meowth-30c139/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - 30th Classic Collection - Alolan Meowth (30C139)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-alolan-meowth-30c139/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-genesect-ex-30cplb097/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution – 30th Classic Collection – Genesect EX (30CPLB097)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-genesect-ex-30cplb097/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-hisuian-zorua-30c145/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - 30th Classic Collection - Hisuian Zorua (30C145)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-hisuian-zorua-30c145/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-solgaleo-gx-30csum089/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution – 30th Classic Collection – Solgaleo GX (30CSUM089)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-solgaleo-gx-30csum089/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-chaos-rising-mega-greninja-ex-cri166/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution – Chaos Rising – Mega Greninja EX (CRI166)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-chaos-rising-mega-greninja-ex-cri166/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-inferno-x-mega-charrizard-ex-m2094/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - Inferno X - Mega Charrizard EX (m2094)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-inferno-x-mega-charrizard-ex-m2094/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-inferno-x-oricorio-ex-m2111/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - Inferno X - Oricorio EX (m2111)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-inferno-x-oricorio-ex-m2111/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-mega-symphonia-mega-guardevoir-ex-m1s087/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - Mega Symphonia - Mega Guardevoir EX (m1S087)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-mega-symphonia-mega-guardevoir-ex-m1s087/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-scarlet-violet-black-bolt-jp-seismitoad-sv11b109/": {
+    "available": true,
+    "title": "Pokémon - Scarlet & Violet - Black Bolt JP - Seismitoad (sv11B109)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-scarlet-violet-black-bolt-jp-seismitoad-sv11b109/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-scarlet-violet-terastal-festival-ex-umbreon-sv8a092/": {
+    "available": true,
+    "title": "Pokémon - Scarlet & Violet - Terastal Festival ex - Umbreon (sv8a092)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-scarlet-violet-terastal-festival-ex-umbreon-sv8a092/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-sword-shield-marine-shadow-roar-lugia-v-cs6ac146/": {
+    "available": true,
+    "title": "Pokémon – Sword & Shield – Marine Shadow: Roar – Lugia V (CS6aC146)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-sword-shield-marine-shadow-roar-lugia-v-cs6ac146/"
+  },
+  "Mr. Packhouse:15645032939859": {
+    "available": true,
+    "title": "Pokémon TCG – Storm Emeralda (M6) Booster Box (JP)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-storm-emeralda-m6-booster-box-jp"
+  },
+  "Mr. Packhouse:15647106138451": {
+    "available": true,
+    "title": "Pokémon TCG – Aura Seeker (M7) Booster (JP)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-aura-seeker-m7-booster-jp"
+  },
+  "Mr. Packhouse:15647106171219": {
+    "available": true,
+    "title": "Pokémon TCG – Storm Emeralda (M6) Booster (JP)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-storm-emeralda-m6-booster-jp"
+  },
+  "Mr. Packhouse:10899536609619": {
+    "available": true,
+    "title": "Pokémon TCG – 30th Celebration (M6a) Booster (JP)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-30th-celebration-m6a-booster-jp"
+  },
+  "Mr. Packhouse:15645032907091": {
+    "available": true,
+    "title": "Pokémon TCG – Aura Seeker (M7) Booster Box (JP)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-aura-seeker-m7-booster-box-jp"
+  },
+  "Mr. Packhouse:15645033005395": {
+    "available": true,
+    "title": "Pokémon 30th Celebration (30C) Booster Box – Vereinfachtes Chinesisch (CN)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-30th-celebration-30c-booster-box-cn"
+  },
+  "Mr. Packhouse:15647106203987": {
+    "available": true,
+    "title": "Pokémon 30th Celebration (30C) Booster – Vereinfachtes Chinesisch (CN)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-30th-celebration-30c-booster-cn"
+  },
+  "Mr. Packhouse:15647106335059": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol. 6 (CBB6C) Booster – Vereinfachtes Chinesisch (CN)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-gem-pack-vol-6-cbb6c-booster-cn"
+  },
+  "Mr. Packhouse:11161897042259": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol. 6 (CBB6C) Booster Box – Vereinfachtes Chinesisch (CN)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-gem-pack-vol-6-cbb6c-booster-box-cn"
+  },
+  "Mr. Packhouse:15647106269523": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol. 7 (CBB7C) Booster – Vereinfachtes Chinesisch (CN)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-gem-pack-vol-7-cbb7c-booster-cn"
   }
 }
