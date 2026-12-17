@@ -23517,7 +23517,7 @@
     "url": "https://pokealp.ch/products/pokemon-sr-sar-mur-set-mega-brave-m1l-jp"
   },
   "PokeAlp:16158977261899": {
-    "available": true,
+    "available": false,
     "title": "Pokémon MEGA Special Deck Set | Méga-Aligatueur ex, Méga-Dracolosse ex & Méga-Ectoplasma ex | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-mega-special-deck-set-aligatueur-dracolosse-ectoplasma-edition-japonaise"
@@ -25107,7 +25107,7 @@
     "url": "https://cardmaniac.ch/products/dragon-ball-super-card-game-chromatic-ascension-booster-display-ultra-bout-series-05-dbs-b32"
   },
   "PokeAlp:16250841596235": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Coffret Cadeau Pikachu-ex Sparkling Radiance | 21 Boosters + Promo | Édition Chinoise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-coffret-cadeau-pikachu-ex-sparkling-radiance-21-boosters-chinois"
@@ -25783,5 +25783,53 @@
     "title": "Dragon Ball Super Card Game Fusion World – Reach the God FB12 Booster Display (EN)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/dragon-ball-super-fusion-world-fb12-reach-the-god-booster-display-en"
+  },
+  "PokeAlp:16148149993803": {
+    "available": true,
+    "title": "Pokémon Wild Force (sv5K) | Display Japonais Scellé",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-wild-force-sv5k-display-japonais-scelle"
+  },
+  "PokeAlp:16148147536203": {
+    "available": true,
+    "title": "Pokémon Triplet Beat (sv1a) | Display Japonais Scellé",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-triplet-beat-sv1a-display-japonais-scelle"
+  },
+  "PokeAlp:16148147503435": {
+    "available": true,
+    "title": "Pokémon Violet ex (sv1V) | Display Japonais Scellé",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-violet-ex-sv1v-display-japonais-scelle"
+  },
+  "PokeAlp:16148149862731": {
+    "available": true,
+    "title": "Pokémon Snow Hazard (sv2P) | Display Japonais Scellé",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-snow-hazard-sv2p-display-japonais-scelle"
+  },
+  "PokeAlp:16148147470667": {
+    "available": true,
+    "title": "Pokémon Raging Surf (sv3a) | Display Japonais Scellé",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-raging-surf-sv3a-display-japonais-scelle"
+  },
+  "PokeAlp:16148149961035": {
+    "available": true,
+    "title": "Pokémon Future Flash (sv4M) | Display Japonais Scellé",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-future-flash-sv4m-display-japonais-scelle"
+  },
+  "PokeAlp:16148149895499": {
+    "available": true,
+    "title": "Pokémon Clay Burst (sv2D) | Display Japonais Scellé",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-clay-burst-sv2d-display-japonais-scelle"
+  },
+  "PokeAlp:16148149928267": {
+    "available": true,
+    "title": "Pokémon Ancient Roar (sv4K) | Display Japonais Scellé",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-ancient-roar-sv4k-display-japonais-scelle"
   }
 }
