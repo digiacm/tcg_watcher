@@ -6135,7 +6135,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-scarlet-violet-paldea-fates-elite-trainer-box-en"
   },
   "Pikaversum:15643779924342": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Ninja Spinner Booster Box",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-ninja-spinner-booster-box"
@@ -11595,13 +11595,13 @@
     "url": "https://japhunter.ch/products/pokemon-mega-abyss-eye-booster-pack-m5-japanese-edition"
   },
   "JapHunter:15382605267267": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Umbreon Collector Bundle | Eevee & Friends Binder Gift Box + Eevee GX Umbreon Collection | Simplified Chinese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-umbreon-collector-bundle-simplified-chinese-edition"
   },
   "JapHunter:15382592356675": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Scarlet & Violet 2026 Mid-Autumn Gift Box | Simplified Chinese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-scarlet-violet-2026-mid-autumn-gift-box-simplified-chinese-edition"
@@ -11619,7 +11619,7 @@
     "url": "https://japhunter.ch/products/pokemon-team-rocket-s-grand-ambition-exclusive-gift-box-simplified-chinese-edition"
   },
   "JapHunter:15373363249475": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Gem Pack Vol.6 Booster Box Display | Simplified Chinese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-gem-pack-vol-6-booster-box-display-simplified-chinese-edition"
@@ -12159,7 +12159,7 @@
     "url": "https://japhunter.ch/products/dragon-ball-visual-adventure-premium-set-vol-1-complete-collector-edition-march-2026-release"
   },
   "JapHunter:15264638206275": {
-    "available": false,
+    "available": true,
     "title": "Premium 360-Card Binder Zip Binder for TCG Cards (9-Pocket)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/premium-360-card-binder-zip-binder-for-tcg-cards-9-pocket"
@@ -12285,7 +12285,7 @@
     "url": "https://japhunter.ch/products/ma-cards-mega-dream-ex-me02-jpn"
   },
   "JapHunter:15238037143875": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Chinese New Year 2026 Gift Box – Limited Edition (Simplified Chinese)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/preorder-pokemon-chinese-new-year-2026-gift-box-limited-edition-simplified-chinese"
@@ -17823,7 +17823,7 @@
     "url": "https://ryu.land/products/pokemon-me02-mega-evolution-phantasmal-flames-booster-display"
   },
   "RyuLand:15127830135114": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Mega Evolution - Mega Charizard - Ultra Premium Collection",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/pokemon-mega-evolution-charizard-ultra-premium-collection"
@@ -20823,7 +20823,7 @@
     "url": "https://boosterbox.ch/products/pokemon-30th-celebration-eevee-blister-en"
   },
   "BoosterBox:15884101878134": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 30th Celebration Binder Collection (5 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30th-celebration-binder-collection-en"
@@ -20865,7 +20865,7 @@
     "url": "https://pokealp.ch/products/elite-trainer-box-pokemon-30th-celebration-en"
   },
   "RyuLand:16046951891274": {
-    "available": false,
+    "available": true,
     "title": "[Box Break] Pokémon - 30th - 30th Celebration - Booster",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/box-break-pokemon-30th-30th-celebration-booster-en"
@@ -21963,7 +21963,7 @@
     "url": "https://japhunter.ch/products/pokemon-regne-delta-me06-display-36-boosters-mega-evolution-francais"
   },
   "JapHunter:15444643512643": {
-    "available": true,
+    "available": false,
     "title": "Pokémon AR CARDS Complete Set | 27 First Partner Cards | 30th Celebration | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-ar-cards-complete-set-27-first-partner-cards-30th-celebration-japanese"
@@ -22779,7 +22779,7 @@
     "url": "https://japhunter.ch/products/psa-10-lillies-clefairy-ex-sar-126-100-battle-partners-sv9-japanese"
   },
   "JapHunter:15469982220611": {
-    "available": false,
+    "available": true,
     "title": "PSA 10 Charizard ex SR #185/165 – Pokémon Card 151 (SV2a) Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-charizard-ex-sr-185-165-pokemon-card-151-sv2a-japanese"
@@ -23229,7 +23229,7 @@
     "url": "https://japhunter.ch/products/psa-10-charmander-ar-168-165-pokemon-card-151-sv2a-japanese"
   },
   "JapHunter:15477682929987": {
-    "available": false,
+    "available": true,
     "title": "PSA 10 Psyduck AR #175/165 – Pokémon Card 151 (SV2a) Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-psyduck-ar-175-165-pokemon-card-151-sv2a-japanese"
@@ -24808,7 +24808,7 @@
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-march-2027-ex-premium-collection/": {
     "available": true,
-    "title": "Pokémon – March 2027 ex – Premium Collection",
+    "title": "Pokémon – Mega Evolution – Mega Lucario Z ex – Premium Collection",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-march-2027-ex-premium-collection/"
   },
@@ -25879,5 +25879,17 @@
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung (ME01) – Booster Bundle (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-bundle-de"
+  },
+  "PokeAlp:16395445240139": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol.8 Display de Boosters (CBB8C) | Lainergie | Édition Chinoise Simplifiée",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-gem-pack-vol-8-lainergie-display-boosters-chinois"
+  },
+  "Mr. Packhouse:15645033038163": {
+    "available": true,
+    "title": "Protecc – Foldar PET Case Pokémon Elite Trainer Box Plus (5er Pack)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/protecc-pet-case-pokemon-elite-trainer-box-plus-5er-pack"
   }
 }
