@@ -27,19 +27,19 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-2-pack-blister-30-jahre"
   },
   "Cardmaniac:8686144520367": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Alola-Kokowei",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-alola-kokowei"
   },
   "Cardmaniac:8686140424367": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Lucario",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-lucario"
   },
   "Cardmaniac:8686136623279": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Poster-Kollektion 30 Jahre",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-poster-k0llektion-30-jahre"
@@ -24495,7 +24495,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-paldean-fates-iron-treads-ex-tin-en"
   },
   "Mr. Packhouse:11066058277203": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Sammelkartenspiel – Hisui-Tornupto-V Tin (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-hisui-tornupto-v-tin-de"
@@ -25707,7 +25707,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-30th-celebration-m6a-booster-jp"
   },
   "Mr. Packhouse:15645032907091": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Aura Seeker (M7) Booster Box (JP)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-aura-seeker-m7-booster-box-jp"
@@ -25873,5 +25873,11 @@
     "title": "Pokémon Méga-Évolution Nuit Noire (ME05) Booster Box | 36 Boosters Français",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-nuit-noire-me05-booster-box-francais-36-boosters"
+  },
+  "Mr. Packhouse:15655417839955": {
+    "available": true,
+    "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung (ME01) – Booster Bundle (DE)",
+    "shop": "Mr. Packhouse",
+    "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-bundle-de"
   }
 }
