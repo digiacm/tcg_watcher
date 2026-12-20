@@ -13689,7 +13689,7 @@
     "url": "https://pokealp.ch/products/mew-ex-ssr-327-190-sv4a-shiny-treasure-ex-psa-10-gem-mint-edition-japonaise"
   },
   "PokeAlp:15936911868235": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Chasing Glory Together Slim Booster Box (CSV10C) | Chinois Simplifié",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-chasing-glory-together-slim-booster-box-csv10c-simplified-chinese"
@@ -14169,7 +14169,7 @@
     "url": "https://pokeuri.ch/products/pokemon-etb-scarlet-violet-destined-rivals"
   },
   "PokeUri:16106570613116": {
-    "available": true,
+    "available": false,
     "title": "POKÉMON 30th CELEBRATION DISPLAY -JP-",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/pre-order-pokemon-30th-anniversary-display-jp"
@@ -20049,13 +20049,13 @@
     "url": "https://boosterbox.ch/products/pokemon-lumiose-city-mini-tin-en"
   },
   "BoosterBox:15827382665590": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Destined Rivals (SV10) Booster Pack",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-destined-rivals-booster-lose-en"
   },
   "BoosterBox:15827382632822": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Phantasmal Flames (ME02) Booster Pack",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-phantasmal-flames-booster-lose-en"
@@ -20109,7 +20109,7 @@
     "url": "https://boosterbox.ch/products/pokemon-mega-charizard-y-ex-tin-en"
   },
   "BoosterBox:15808757498230": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Stellar Crown (SV07) Booster Pack",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-stellar-crown-booster-en"
@@ -22041,7 +22041,7 @@
     "url": "https://pokealp.ch/products/eevee-ar-755-742-mc-start-deck-100-battle-collection-psa-10-gem-mint-edition-japonaise"
   },
   "PokeAlp:16093362094411": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Gem Pack Vol.7 Display de Boosters (CBB7C) | Psykokwak | Édition Chinoise Simplifiée",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-gem-pack-vol-7-psykokwak-display-boosters-chinois"
@@ -24549,7 +24549,7 @@
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-reach-the-god-fb12-booster-box-display-edition-japonaise"
   },
   "Pikaversum:16023523688822": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG: 30th Celebration – Tech Sticker Collection Display (12 Stück) / EN",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-tech-sticker-collection-display-en"
@@ -25095,7 +25095,7 @@
     "url": "https://boosterbox.ch/products/pokemon-erhabene-helden-premium-poster-kollektion-lucario-de"
   },
   "BoosterBox:16056506351990": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Prismatische Entwicklungen (SV08.5) Top-Trainer-Box (9 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-prismatische-entwicklungen-etb-de"
