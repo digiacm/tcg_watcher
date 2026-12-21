@@ -12087,7 +12087,7 @@
     "url": "https://japhunter.ch/products/preorder-dragon-ball-fusion-world-fierce-battle-gogeta-pack-vjump-exclusive-japanese-edition"
   },
   "JapHunter:15194308247875": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Center Bundle Tohoku / Hiroshima / Fukuoka (The 3 boxes)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-center-bundle-tohoku-hiroshima-fukuoka"
@@ -13581,7 +13581,7 @@
     "url": "https://japhunter.ch/products/vstar-univers-display-s12a"
   },
   "PokeAlp:15995030438219": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Center Special Box Bundle Tohoku, Hiroshima, Fukuoka (3 coffrets) | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-center-special-box-bundle-tohoku-hiroshima-fukuoka"
@@ -13905,7 +13905,7 @@
     "url": "https://pokealp.ch/products/pikachu-020-mp-promo-mcdonalds-japon-2025-carte-japonaise"
   },
   "PokeAlp:15852691259723": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Start Deck 100 — Battle Collection | Deck Aléatoire 60 Cartes | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-start-deck-100-battle-collection-deck-aleatoire-japonais"
@@ -23085,7 +23085,7 @@
     "url": "https://ryu.land/products/pok-mon-30th-30th-celebration-binder-collection"
   },
   "BoosterBox:15995404779894": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Abyss Eye (M5) Booster Display (Japanisch, 30 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-abyss-eye-display-jp"
@@ -25617,7 +25617,7 @@
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-celebration-sylveon-ex-30thc130/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-alolan-meowth-30c139/": {
-    "available": false,
+    "available": true,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Alolan Meowth (30C139)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-alolan-meowth-30c139/"
@@ -25629,7 +25629,7 @@
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-genesect-ex-30cplb097/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-hisuian-zorua-30c145/": {
-    "available": false,
+    "available": true,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Hisuian Zorua (30C145)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-hisuian-zorua-30c145/"
@@ -25773,7 +25773,7 @@
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-salamence-ex-30c109/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-zapdos-30c133/": {
-    "available": false,
+    "available": true,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Zapdos (30C133)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-zapdos-30c133/"
@@ -26041,5 +26041,41 @@
     "title": "Pokémon Scarlet ex (sv1S) | Display Japonais Scellé",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-scarlet-ex-sv1s-display-japonais-scelle"
+  },
+  "JapHunter:15515909128515": {
+    "available": true,
+    "title": "Pokémon Gem Pack Vol.8 Booster Box (CBB8C) | 18 Packs, 4 Holo Cards Each | Simplified Chinese Edition",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/pokemon-gem-pack-vol-8-cbb8c-booster-box-simplified-chinese"
+  },
+  "BoosterBox:16113363681654": {
+    "available": false,
+    "title": "Pokémon Flowing Fists (ME07) Booster Bundle (6 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-flowing-fists-bundle-en"
+  },
+  "BoosterBox:16113363648886": {
+    "available": false,
+    "title": "Pokémon Flowing Fists (ME07) Elite Trainer Box (9 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-flowing-fists-etb-en"
+  },
+  "BoosterBox:16113363583350": {
+    "available": false,
+    "title": "Pokémon Flowing Fists (ME07) Booster Display (36 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-flowing-fists-display-en"
+  },
+  "BoosterBox:16113363517814": {
+    "available": true,
+    "title": "Pokémon 30th Celebration Booster Pack",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-30th-celebration-booster-lose-en"
+  },
+  "BoosterBox:16113363452278": {
+    "available": true,
+    "title": "Pokémon Prismatische Entwicklungen (SV08.5) Booster Bundle (6 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-prismatische-entwicklungen-bundle-de"
   }
 }
