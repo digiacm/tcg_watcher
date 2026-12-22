@@ -75,7 +75,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-ordner-kollektion-30-jahre"
   },
   "Cardmaniac:8685435289775": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Top-Trainer-Box 30 Jahre",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-top-trainer-box-30-jahre"
@@ -11518,7 +11518,7 @@
   },
   "JapHunter:15402901799235": {
     "available": true,
-    "title": "Pokémon AR CARDS Storm Emeralda (M6) Japanese",
+    "title": "Pokémon Storm Emeralda (M6) AR Card, SR Card & SAR Card | Single Cards 077/076 to 112/076 | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-ar-cards-storm-emeralda-m6-japanese"
   },
@@ -11865,7 +11865,7 @@
     "url": "https://japhunter.ch/products/psa-10-2025-pokemon-m2-jp-mega-charizard-x-ex-110-sar"
   },
   "JapHunter:15346912592195": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 100 Art Rare  Mystery AR Cards Bulk Pack/ Illustration Cards | Random Pack",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-mystery-ar-cards-bulk-pack-100-art-rare-illustration-cards-random-pack-duplicates-possible"
@@ -12382,7 +12382,7 @@
   },
   "JapHunter:15207676117315": {
     "available": true,
-    "title": "Pokémon AR CARDS Mega Dream ex (M2a) Japanese",
+    "title": "Pokémon Mega Dream ex (M2a) AR, MA & SAR Cards | Single Cards 194/193 to 249/193 | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-ar-cards-mega-dream-ex-m2a-japanese"
   },
@@ -12651,7 +12651,7 @@
     "url": "https://japhunter.ch/products/pokemon-mega-brave-m1l-booster-japanese-copie"
   },
   "JapHunter:15132925985091": {
-    "available": true,
+    "available": false,
     "title": "Pokémon MEGA Brave (M1L) Booster Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-mega-brave-m1l-booster-japanese"
@@ -20163,7 +20163,7 @@
     "url": "https://boosterbox.ch/products/pokemon-chaos-rising-bundle-en"
   },
   "BoosterBox:15721420652918": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Ascended Heroes (ME02.5) Booster Bundle (Englisch, 6 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-ascended-heroes-bundle-en"
@@ -20865,7 +20865,7 @@
     "url": "https://pokealp.ch/products/elite-trainer-box-pokemon-30th-celebration-en"
   },
   "RyuLand:16046951891274": {
-    "available": true,
+    "available": false,
     "title": "[Box Break] Pokémon - 30th - 30th Celebration - Booster",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/box-break-pokemon-30th-30th-celebration-booster-en"
@@ -21171,7 +21171,7 @@
     "url": "https://boosterbox.ch/products/pokemon-30-jahre-feelinara-ex-tin-de"
   },
   "BoosterBox:15912678621558": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Erhabene Helden (ME02.5) Booster Bundle (6 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-erhabene-helden-bundle-de"
@@ -23211,8 +23211,8 @@
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-delta-reign-me06-booster-pack/"
   },
   "JapHunter:15475188695363": {
-    "available": false,
-    "title": "Mystery Slab Premium | Japanese Pokémon PSA 10 |",
+    "available": true,
+    "title": "Mystery Slab Premium | Japanese Pokémon PSA 10",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/mystery-slab-premium-japanese-pokemon-psa-10-limited-edition"
   },
@@ -26173,5 +26173,53 @@
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Pikachu (30C023)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-pikachu-30c023/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-galarian-meowth-30c141/": {
+    "available": true,
+    "title": "Pokémon - Mega Evolution - 30th Classic Collection - Galarian Meowth (30C141)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-galarian-meowth-30c141/"
+  },
+  "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-metagross-30cds011/": {
+    "available": true,
+    "title": "Pokémon – Mega Evolution – 30th Classic Collection – Metagross (30CDS011)",
+    "shop": "The Uncommon Shop",
+    "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-metagross-30cds011/"
+  },
+  "JapHunter:15516869198147": {
+    "available": true,
+    "title": "PSA 10 Magikarp Classic Collection #165/103 – 30th Celebration (M6a) Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-magikarp-classic-collection-165-103-30th-celebration-m6a-japanese"
+  },
+  "JapHunter:15516869099843": {
+    "available": true,
+    "title": "PSA 10 Pikachu ex SAR #127/103 – 30th Celebration (M6a) Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-pikachu-ex-sar-127-103-30th-celebration-m6a-japanese"
+  },
+  "JapHunter:15516869067075": {
+    "available": true,
+    "title": "PSA 10 Umbreon ex Full Art #044/040 – 30th Celebration Premium Deck Set Espeon & Umbreon Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-umbreon-ex-full-art-044-040-30th-celebration-premium-deck-set-japanese"
+  },
+  "JapHunter:15516867297603": {
+    "available": true,
+    "title": "PSA 10 Mew ex Futuristic Rare #135/103 – 30th Celebration (M6a) Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-mew-ex-futuristic-rare-135-103-30th-celebration-m6a-japanese"
+  },
+  "JapHunter:15516867264835": {
+    "available": true,
+    "title": "PSA 10 Lugia Classic Collection #142/103 – 30th Celebration (M6a) Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-lugia-classic-collection-142-103-30th-celebration-m6a-japanese"
+  },
+  "JapHunter:15516866904387": {
+    "available": true,
+    "title": "PSA 10 Mew ex SAR #129/103 – 30th Celebration (M6a) Japanese",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/psa-10-mew-ex-sar-129-103-30th-celebration-m6a-japanese"
   }
 }
