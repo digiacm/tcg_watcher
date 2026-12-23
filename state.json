@@ -2823,7 +2823,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-pokemon-ex-tin"
   },
   "Pikaversum:15840203538806": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG: 30th Celebration Sylveon ex Box & Greninja ex Box",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-sylveon-ex-box-greninja-ex-box"
@@ -4965,7 +4965,7 @@
     "url": "https://pikaversum.ch/products/dhelmise-088-081-m5-088-081"
   },
   "Pikaversum:15782953877878": {
-    "available": true,
+    "available": false,
     "title": "Xerneas - 089/083 [m4 - 089/083]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/xerneas-089-083-m4-089-083"
@@ -8655,7 +8655,7 @@
     "url": "https://pikaversum.ch/products/veluza-070-066-sv4k-ancient-roar-565825"
   },
   "Pikaversum:15340548948342": {
-    "available": true,
+    "available": false,
     "title": "Raboot - 106/102 [SV7 - 106/102]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/raboot-106-102-sv7-stellar-miracle-567961"
@@ -10041,7 +10041,7 @@
     "url": "https://pikaversum.ch/products/magnezone-193-172-s12a-vstar-universe-571731"
   },
   "Pikaversum:15316831273334": {
-    "available": true,
+    "available": false,
     "title": "Noibat - 111/100 [SV9 - 111/100]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/noibat-111-100-sv9-battle-partners-614987"
@@ -10443,7 +10443,7 @@
     "url": "https://pikaversum.ch/products/ultra-pro-pokemon-elite-trainer-box-acryl-display-box"
   },
   "Pikaversum:15121010458998": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Japan Mystery Booster",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-japan-mystery-booster"
@@ -25036,7 +25036,7 @@
   },
   "JapHunter:15499536728387": {
     "available": true,
-    "title": "Pokémon AR Cards MEGA Aura Seeker (M7) | Art Rare Singles | Japanese Edition",
+    "title": "Pokémon MEGA Aura Seeker (M7) AR Card, SR Card & SAR Card | Single Cards 079/078 to 111/078 | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-ar-cards-mega-aura-seeker-m7-japanese"
   },
@@ -26145,7 +26145,7 @@
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-mew-30c065/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-mew-ex-30c066/": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Mew ex (30C066)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-mew-ex-30c066/"
