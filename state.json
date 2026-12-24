@@ -75,7 +75,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-ordner-kollektion-30-jahre"
   },
   "Cardmaniac:8685435289775": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Top-Trainer-Box 30 Jahre",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-top-trainer-box-30-jahre"
@@ -12087,7 +12087,7 @@
     "url": "https://japhunter.ch/products/preorder-dragon-ball-fusion-world-fierce-battle-gogeta-pack-vjump-exclusive-japanese-edition"
   },
   "JapHunter:15194308247875": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Center Bundle Tohoku / Hiroshima / Fukuoka (The 3 boxes)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-center-bundle-tohoku-hiroshima-fukuoka"
@@ -25011,7 +25011,7 @@
     "url": "https://pokealp.ch/products/pokemon-ar-set-aura-seeker-m7-jp"
   },
   "Cardmaniac:10383722217647": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Ultra-Premium-Kollektion 30 Jahre – Nacht",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-nacht"
@@ -26293,5 +26293,131 @@
     "title": "Ultra PRO – Pokémon Pikachu – 9-Pocket Portfolio",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/ultra-pro-pokemon-pikachu-9-pocket-portfolio"
+  },
+  "PokeAlp:16418692170059": {
+    "available": true,
+    "title": "N's Zoroark ex SAR 127/100 | SV9 Battle Partners | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/ns-zoroark-ex-sar-127-100-sv9-battle-partners-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418692104523": {
+    "available": true,
+    "title": "Kyurem ex SAR 168/086 | SV11B Black Bolt | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/kyurem-ex-sar-168-086-sv11b-black-bolt-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418692038987": {
+    "available": true,
+    "title": "Mega Kangaskhan ex SAR 089/063 | M1S Mega Symphonia | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/mega-kangaskhan-ex-sar-089-063-m1s-mega-symphonia-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691973451": {
+    "available": true,
+    "title": "Mega Venusaur ex SAR 087/063 | M1L Mega Brave | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/mega-venusaur-ex-sar-087-063-m1l-mega-brave-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691940683": {
+    "available": true,
+    "title": "Mega Lucario ex SAR 088/063 | M1L Mega Brave | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/mega-lucario-ex-sar-088-063-m1l-mega-brave-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691842379": {
+    "available": true,
+    "title": "Charizard V SAR 211/172 | s12a VSTAR Universe | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/charizard-v-sar-211-172-s12a-vstar-universe-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691809611": {
+    "available": true,
+    "title": "Team Rocket's Mewtwo ex SR 114/098 | SV10 Glory of Team Rocket | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/team-rockets-mewtwo-ex-sr-114-098-sv10-glory-of-team-rocket-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691711307": {
+    "available": true,
+    "title": "Charizard CHR 187/184 | s8b VMAX Climax | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/charizard-chr-187-184-s8b-vmax-climax-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691678539": {
+    "available": true,
+    "title": "Eevee CHR 210/184 | s8b VMAX Climax | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/eevee-chr-210-184-s8b-vmax-climax-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691645771": {
+    "available": true,
+    "title": "Eevee AR 078/066 | SV5a Crimson Haze | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/eevee-ar-078-066-sv5a-crimson-haze-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691547467": {
+    "available": true,
+    "title": "Jolteon ex SAR 209/187 | SV8a Terastal Festival ex | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/jolteon-ex-sar-209-187-sv8a-terastal-festival-ex-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691481931": {
+    "available": true,
+    "title": "Vaporeon ex SAR 205/187 | SV8a Terastal Festival ex | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/vaporeon-ex-sar-205-187-sv8a-terastal-festival-ex-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691449163": {
+    "available": true,
+    "title": "Eevee ex SAR 223/187 | SV8a Terastal Festival ex | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/eevee-ex-sar-223-187-sv8a-terastal-festival-ex-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418691350859": {
+    "available": true,
+    "title": "Charizard ex SR 185/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/charizard-ex-sr-185-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418686697803": {
+    "available": true,
+    "title": "Mew ex SR 195/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/mew-ex-sr-195-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418686599499": {
+    "available": true,
+    "title": "Nidoking AR 174/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/nidoking-ar-174-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418686533963": {
+    "available": true,
+    "title": "Bulbasaur AR 166/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/bulbasaur-ar-166-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418686468427": {
+    "available": true,
+    "title": "Ivysaur AR 167/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/ivysaur-ar-167-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418686435659": {
+    "available": true,
+    "title": "Squirtle AR 170/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/squirtle-ar-170-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418686370123": {
+    "available": true,
+    "title": "Mewtwo AR 183/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/mewtwo-ar-183-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
+  },
+  "PokeAlp:16418686304587": {
+    "available": true,
+    "title": "Charmander AR 168/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/charmander-ar-168-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
   }
 }
