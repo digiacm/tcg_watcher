@@ -657,7 +657,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-pokemon-center-hiroshima-special-box"
   },
   "Cardmaniac:8323016392879": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Inferno X Booster Box",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-inferno-x-booster-box"
@@ -3351,7 +3351,7 @@
     "url": "https://pikaversum.ch/products/gym-trainer-full-art-shf-068-072"
   },
   "Pikaversum:15808378667382": {
-    "available": true,
+    "available": false,
     "title": "Rocket's Zapdos (German) [CCC - 15/132]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/rocket-s-zapdos-ccc-15-132"
@@ -3627,7 +3627,7 @@
     "url": "https://pikaversum.ch/products/sonia-full-art-swsh02-192-192"
   },
   "Pikaversum:15806698586486": {
-    "available": true,
+    "available": false,
     "title": "Roy (Full Art) [SWSH07 - 202/203]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/raihan-full-art-swsh07-202-203"
@@ -13683,7 +13683,7 @@
     "url": "https://pokealp.ch/products/kasumis-lapras-ar-072-063-sv9a-battle-partners-psa-10-gem-mint-edition-japonaise"
   },
   "PokeAlp:15937020592459": {
-    "available": true,
+    "available": false,
     "title": "Mew ex SSR 327/190 | SV4a Shiny Treasure ex | PSA 10 Gem Mint | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/mew-ex-ssr-327-190-sv4a-shiny-treasure-ex-psa-10-gem-mint-edition-japonaise"
@@ -23613,7 +23613,7 @@
     "url": "https://pikaversum.ch/products/custom-vest-dlr-091-103"
   },
   "Pikaversum:16004710039926": {
-    "available": true,
+    "available": false,
     "title": "Heatmor (German) [DLR - 024/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/heatmor-dlr-024-103"
@@ -23625,7 +23625,7 @@
     "url": "https://pikaversum.ch/products/pawmo-dlr-038-103"
   },
   "Pikaversum:16004709253494": {
-    "available": true,
+    "available": false,
     "title": "Altaria (German) [DLR - 082/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/altaria-082-103-dlr-082-103"
@@ -23637,19 +23637,19 @@
     "url": "https://pikaversum.ch/products/onix-dlr-051-103"
   },
   "Pikaversum:16004708532598": {
-    "available": true,
+    "available": false,
     "title": "Miraidon (German) [DLR - 042/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/miraidon-dlr-042-103"
   },
   "Pikaversum:16004708172150": {
-    "available": true,
+    "available": false,
     "title": "Jellicent (German) [DLR - 028/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/jellicent-dlr-028-103"
   },
   "Pikaversum:16004707811702": {
-    "available": true,
+    "available": false,
     "title": "Mantine (German) [DLR - 025/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/mantine-dlr-025-103"
@@ -23949,7 +23949,7 @@
     "url": "https://pikaversum.ch/products/miraidon-pbl-028-084"
   },
   "Pikaversum:16004701880694": {
-    "available": true,
+    "available": false,
     "title": "Vespiquen (German) [DLR - 007/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/vespiquen-dlr-007-103"
@@ -25017,7 +25017,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-nacht"
   },
   "Cardmaniac:10383676244143": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – Ultra-Premium-Kollektion 30 Jahre – Tag",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-tag"
