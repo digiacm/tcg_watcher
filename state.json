@@ -2019,7 +2019,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-espeon-ex-umbreon-ex-30th-celebration-premium-deck-set-jpn"
   },
   "Pikaversum:15881421390198": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG – 30th Celebration Booster Box (JPN, M6a)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-booster-box-jpn-m6a"
@@ -13605,7 +13605,7 @@
     "url": "https://pokealp.ch/products/pokemon-30th-anniversary-deluxe-deck-espeon-ex-chinese"
   },
   "PokeAlp:15984730177867": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 30th Anniversary Celebration Deluxe Deck Set Noctali ex | Édition Chinoise Simplifiée",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-30th-anniversary-deluxe-deck-umbreon-ex-chinese"
@@ -21147,7 +21147,7 @@
     "url": "https://pokealp.ch/products/pokemon-30th-celebration-m6a-legendary-reprint-cartes-japonaises"
   },
   "PokeAlp:16044584468811": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Terastal Gathering Booster Box Display (CSV9.5 C) | Édition Chinois simplifié",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-terastal-gathering-booster-box-display-csv9-5-c-chinese"
@@ -26235,7 +26235,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-pokemon-day-2027-collection"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-articuno-30c132/": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Articuno (30C132)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-articuno-30c132/"
@@ -26253,7 +26253,7 @@
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-delcatty-30crs005/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-gengar-ex-30c090/": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Gengar ex (30C090)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-gengar-ex-30c090/"
@@ -26415,7 +26415,7 @@
     "url": "https://pokealp.ch/products/mewtwo-ar-183-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
   },
   "PokeAlp:16418686304587": {
-    "available": true,
+    "available": false,
     "title": "Charmander AR 168/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/charmander-ar-168-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
@@ -26437,5 +26437,11 @@
     "title": "[Box Break] Pokémon - ME01 - Mega Evolution - Base - Booster",
     "shop": "RyuLand",
     "url": "https://ryu.land/products/box-break-pok-mon-me01-mega-evolution-base-booster"
+  },
+  "Pikaversum:16119965417846": {
+    "available": true,
+    "title": "Pokémon TCG: Mega Evolution – Mega Rayquaza ex Premium Tournament Collection",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-en-de"
   }
 }
