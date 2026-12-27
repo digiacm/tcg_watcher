@@ -2121,7 +2121,7 @@
     "url": "https://pikaversum.ch/products/audino-076-086-poke-ball-pattern-sv11b-076-086"
   },
   "Pikaversum:15880139669878": {
-    "available": true,
+    "available": false,
     "title": "Snover [DRI - 059/182]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/snover-dri-059-182"
@@ -2727,7 +2727,7 @@
     "url": "https://pikaversum.ch/products/brute-bonnet-077-066-sv4k-077-066"
   },
   "Pikaversum:15858950078838": {
-    "available": true,
+    "available": false,
     "title": "Helioptile - 070/063 [m1S - 070/063]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/helioptile-070-063-m1s-070-063"
@@ -3795,7 +3795,7 @@
     "url": "https://pikaversum.ch/products/duraludon-v-swsh07-122-203"
   },
   "Pikaversum:15806678073718": {
-    "available": true,
+    "available": false,
     "title": "Fiaro V [SWSH04 - 029/185]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/talonflame-v-swsh04-029-185"
@@ -4149,7 +4149,7 @@
     "url": "https://pikaversum.ch/products/swablu-swsh07-132-203"
   },
   "Pikaversum:15797068661110": {
-    "available": true,
+    "available": false,
     "title": "Rowlet [SHF - 006/072]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/rowlet-shf-006-072"
@@ -4161,7 +4161,7 @@
     "url": "https://pikaversum.ch/products/raichu-swsh07-050-203"
   },
   "Pikaversum:15797068464502": {
-    "available": true,
+    "available": false,
     "title": "Indeedee [SHF - 056/072]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/indeedee-shf-056-072"
@@ -4209,7 +4209,7 @@
     "url": "https://pikaversum.ch/products/morgrem-shfsv-sv084-sv122"
   },
   "Pikaversum:15797068136822": {
-    "available": true,
+    "available": false,
     "title": "Trapinch [SHF - 040/072]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/trapinch-shf-040-072"
@@ -4647,7 +4647,7 @@
     "url": "https://pikaversum.ch/products/iron-moth-069-066-sv4m-069-066"
   },
   "Pikaversum:15785768812918": {
-    "available": true,
+    "available": false,
     "title": "Phione - 071/066 [SV5a - 071/066]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/phione-071-066-sv5a-071-066"
@@ -4851,7 +4851,7 @@
     "url": "https://pikaversum.ch/products/flamigo-082-071-sv2d-clay-burst-565944"
   },
   "Pikaversum:15375076196726": {
-    "available": true,
+    "available": false,
     "title": "Deerling - 073/071 [SV5M - 073/071]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/deerling-073-071-sv5m-cyber-judge-566224"
@@ -10059,7 +10059,7 @@
     "url": "https://pikaversum.ch/products/chatot-081-071-sv5k-wild-force-568415"
   },
   "Pikaversum:15316831043958": {
-    "available": true,
+    "available": false,
     "title": "Cutiefly - 078/071 [SV5M - 078/071]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/cutiefly-078-071-sv5m-cyber-judge-566229"
@@ -12957,7 +12957,7 @@
     "url": "https://japhunter.ch/products/pokemon-white-flare-cards-sv11w-japanese"
   },
   "JapHunter:15036545335619": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Mega Brave + Mega Symphonia Duo Booster Box Display Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-mega-brave-mega-symphonia-booster-box-duo-set-japanese-edition-exclusive-collectors-offer"
@@ -22875,7 +22875,7 @@
     "url": "https://pikaversum.ch/products/mandibuzz-ex-me-ascended-heroes-675951"
   },
   "Pikaversum:15990016213366": {
-    "available": true,
+    "available": false,
     "title": "Gladion's Final Battle [PBL - 108/084]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/gladion-s-final-battle-108-084-me05-pitch-black-704865"
@@ -26473,5 +26473,29 @@
     "title": "Pokémon Prismatic Evolutions Accessory Pouch Special Collection",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-prismatic-evolutions-accessory-pouch-special-collection-en"
+  },
+  "Pikaversum:16119970365814": {
+    "available": true,
+    "title": "Pokémon TCG: Heroic Charge ex Tin-Box Set (3er-Set)",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pokemon-tcg-heroic-charge-ex-tin-set-en-de-fr-it"
+  },
+  "Pikaversum:16119925670262": {
+    "available": true,
+    "title": "Pokémon TCG: Mega Evolution – Flowing Fists Elite Trainer Box (ME07)",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box-en-de-fr"
+  },
+  "Pikaversum:16119925571958": {
+    "available": true,
+    "title": "Pokémon TCG: Mega Evolution – Flowing Fists Booster Bundle (ME07)",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-en-de-fr"
+  },
+  "Pikaversum:16119918887286": {
+    "available": true,
+    "title": "Pokémon TCG: Mega Evolution – Flowing Fists Booster Display (ME07)",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pokemon-tcg-mega-evolution-flowing-fists-booster-display-en-de-fr-it"
   }
 }
