@@ -23019,7 +23019,7 @@
     "url": "https://pokealp.ch/products/pokemon-ar-set-151-sv2a-jp"
   },
   "PokeAlp:16140111479115": {
-    "available": true,
+    "available": false,
     "title": "Pokémon White Flare | Display Slim Box ou Jumbo Box | Édition Chinoise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-white-flare-display-edition-chinoise"
@@ -25480,7 +25480,7 @@
   },
   "BoosterBox:16096383762806": {
     "available": true,
-    "title": "Pokémon 151 (SV03.5) Mini-Tin (2 Packs)",
+    "title": "Pokémon 151 (SV03.5) Mini-Tin (Deutsch, 2 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-151-tin-de"
   },
@@ -26443,5 +26443,35 @@
     "title": "Pokémon TCG: Mega Evolution – Mega Rayquaza ex Premium Tournament Collection",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-en-de"
+  },
+  "BoosterBox:16120783798646": {
+    "available": true,
+    "title": "Pokémon Destined Rivals (SV10) Elite Trainer Box (9 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-destined-rivals-etb-en"
+  },
+  "BoosterBox:16120783634806": {
+    "available": true,
+    "title": "Pokémon 151 (SV03.5) Mini Tin (Englisch, 2 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-151-tin-en"
+  },
+  "BoosterBox:16120783602038": {
+    "available": true,
+    "title": "Pokémon Fusionsangriff (SWSH08) Booster Pack",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-fusionsangriff-booster-lose-de"
+  },
+  "BoosterBox:16120783569270": {
+    "available": true,
+    "title": "Pokémon Ascended Heroes Deluxe Pin Collection (Englisch, 5 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-ascended-heroes-first-partners-deluxe-pin-collection-en"
+  },
+  "BoosterBox:16120783405430": {
+    "available": true,
+    "title": "Pokémon Prismatic Evolutions Accessory Pouch Special Collection",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-prismatic-evolutions-accessory-pouch-special-collection-en"
   }
 }
