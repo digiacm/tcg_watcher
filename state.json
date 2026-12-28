@@ -2055,7 +2055,7 @@
     "url": "https://pikaversum.ch/products/kyogre-meg-034-132"
   },
   "Pikaversum:15880142094710": {
-    "available": false,
+    "available": true,
     "title": "Charmeleon (Cosmos Holo) [MEP - 079]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/charmeleon-079-cosmos-holo-mep-079"
@@ -3105,8 +3105,8 @@
     "url": "https://pikaversum.ch/products/morpeko-ex-055-084-pbl-055-084"
   },
   "Pikaversum:15821836222838": {
-    "available": false,
-    "title": "Mega Pyroar ex - 099/086 [CRI - 099/086]",
+    "available": true,
+    "title": "Mega Pyroar ex [CRI - 099/086]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/mega-pyroar-ex-099-086-cri-099-086"
   },
@@ -3867,8 +3867,8 @@
     "url": "https://pikaversum.ch/products/fan-rotom-250-217-asc-250-217"
   },
   "Pikaversum:15803171996022": {
-    "available": false,
-    "title": "Larry's Staraptor - 249/217 [ASC - 249/217]",
+    "available": true,
+    "title": "Larry's Staraptor [ASC - 249/217]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/larry-s-staraptor-249-217-asc-249-217"
   },
@@ -5673,7 +5673,7 @@
     "url": "https://pikaversum.ch/products/druddigon-swsh12-tg-tg09-tg30"
   },
   "Pikaversum:15769876234614": {
-    "available": false,
+    "available": true,
     "title": "Mega Dragalge ex [CRI - 065/086]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/mega-dragalge-ex-065-086-cri-065-086"
@@ -6171,8 +6171,8 @@
     "url": "https://pikaversum.ch/products/mega-gengar-ex-125-217-me-ascended-heroes-675937"
   },
   "Pikaversum:15630804124022": {
-    "available": false,
-    "title": "Counter Gain - 259/217 [ASC - 259/217]",
+    "available": true,
+    "title": "Counter Gain [ASC - 259/217]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/counter-gain-259-217-me-ascended-heroes-676071"
   },
@@ -6309,7 +6309,7 @@
     "url": "https://pikaversum.ch/products/mega-kangaskhan-ex-104-132-me01-mega-evolution-654443"
   },
   "Pikaversum:15576800526710": {
-    "available": false,
+    "available": true,
     "title": "Marnie's Grimmsnarl ex [DRI - 136/182]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/marnie-s-grimmsnarl-ex-sv10-destined-rivals-630823"
@@ -12507,7 +12507,7 @@
     "url": "https://japhunter.ch/products/pokemon-first-partner-gift-box-charmander-collect-151-vol-1-chinese-copie"
   },
   "JapHunter:15151327019331": {
-    "available": true,
+    "available": false,
     "title": "Pokémon First Partner Gift Box “Charmander” (Collect 151 Vol.4) Chinese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-first-partner-gift-box-charmander-collect-151-vol-1-chinese"
@@ -22935,8 +22935,8 @@
     "url": "https://pikaversum.ch/products/chi-yu-ex-040-193-sv02-paldea-evolved-497451"
   },
   "Pikaversum:15989952282998": {
-    "available": false,
-    "title": "Articuno (German) [30C - 132/128]",
+    "available": true,
+    "title": "Articuno [30C - 132/128]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/articuno-132-128-me-30th-celebration-716220"
   },
@@ -24585,7 +24585,7 @@
     "url": "https://pokealp.ch/products/pokemon-jeu-de-societe-es-tu-de-la-team-rocket-edition-japonaise"
   },
   "Mr. Packhouse:10628851040595": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Sammelkartenspiel – Mega-Entwicklung – Fatale Flammen (ME02) – Booster (DE)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-fatale-flammen-booster"
@@ -25275,7 +25275,7 @@
     "url": "https://pikaversum.ch/products/bloodmoon-ursaluna-ex-084-066-sv5a-084-066"
   },
   "Pikaversum:16064116195702": {
-    "available": false,
+    "available": true,
     "title": "Talonflame ex [DLR - 088/103]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/talonflame-ex-088-103-dlr-088-103"
@@ -26497,5 +26497,227 @@
     "title": "Pokémon TCG: Mega Evolution – Flowing Fists Booster Display (ME07)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-mega-evolution-flowing-fists-booster-display-en-de-fr-it"
+  },
+  "Pikaversum:16122381140342": {
+    "available": true,
+    "title": "Regice-ex [ASC - 048/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/regice-ex-asc-048-217"
+  },
+  "Pikaversum:16122381042038": {
+    "available": true,
+    "title": "Mega-Guardevoir-ex [ASC - 089/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/mega-gardevoir-ex-asc-089-217"
+  },
+  "Pikaversum:16122381009270": {
+    "available": true,
+    "title": "Voltobal-ex [ASC - 058/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/voltorb-ex-asc-058-217"
+  },
+  "Pikaversum:16122380943734": {
+    "available": true,
+    "title": "Chaneira [M18 - 10/12]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/chansey-10-12-m18-010-012"
+  },
+  "Pikaversum:16122380910966": {
+    "available": true,
+    "title": "Famieps [30C - 146/128]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/maushold-146-128-30c-146-128"
+  },
+  "Pikaversum:16122380878198": {
+    "available": true,
+    "title": "Pikachu [M18 - 4/12]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-4-12-m18-004-012"
+  },
+  "Pikaversum:16122378944886": {
+    "available": true,
+    "title": "Zapdos - 108/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/zapdos-108-103-m6a-108-103"
+  },
+  "Pikaversum:16122378781046": {
+    "available": true,
+    "title": "Pikachu - 045/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-045-103-m6a-045-103"
+  },
+  "Pikaversum:16122378584438": {
+    "available": true,
+    "title": "Pikachu - 028/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-028-103-m6a-028-103"
+  },
+  "Pikaversum:16122378420598": {
+    "available": true,
+    "title": "Mega Absol Z ex - 030/078 [m7]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/mega-absol-z-ex-030-078-m7-030-078"
+  },
+  "Pikaversum:16122378223990": {
+    "available": true,
+    "title": "Fuecoco ex - 009/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/fuecoco-ex-009-103-m6a-009-103"
+  },
+  "Pikaversum:16122378060150": {
+    "available": true,
+    "title": "Sigilyph ex - 031/078 [m7]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/sigilyph-ex-031-078-m7-031-078"
+  },
+  "Pikaversum:16122377929078": {
+    "available": true,
+    "title": "Floatzel ex - 020/078 [m7]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/floatzel-ex-020-078-m7-020-078"
+  },
+  "Pikaversum:16122377732470": {
+    "available": true,
+    "title": "Shadowy Darkess Energy [m7 - 106/078]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/shadowy-darkess-energy-m7-106-078"
+  },
+  "Pikaversum:16122377535862": {
+    "available": true,
+    "title": "Lycanroc - 113/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/lycanroc-113-103-m6a-113-103"
+  },
+  "Pikaversum:16122377372022": {
+    "available": true,
+    "title": "Sylveon ex - 059/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/sylveon-ex-059-103-m6a-059-103"
+  },
+  "Pikaversum:16122377109878": {
+    "available": true,
+    "title": "Pikachu - 042/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-042-103-m6a-042-103"
+  },
+  "Pikaversum:16122376814966": {
+    "available": true,
+    "title": "Pikachu - 038/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-038-103-m6a-038-103"
+  },
+  "Pikaversum:16122376552822": {
+    "available": true,
+    "title": "Pikachu - 035/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-035-103-m6a-035-103"
+  },
+  "Pikaversum:16122376388982": {
+    "available": true,
+    "title": "Pikachu - 030/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-030-103-m6a-030-103"
+  },
+  "Pikaversum:16122376028534": {
+    "available": true,
+    "title": "Pikachu - 032/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-032-103-m6a-032-103"
+  },
+  "Pikaversum:16122375799158": {
+    "available": true,
+    "title": "Pikachu - 018/103 [m6a]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-018-103-m6a-018-103"
+  },
+  "Pikaversum:16122369802614": {
+    "available": true,
+    "title": "Weavile [ASC - 228/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/weavile-228-217-asc-228-217"
+  },
+  "Pikaversum:16122369606006": {
+    "available": true,
+    "title": "Cheren [ASC - 258/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/cheren-asc-258-217"
+  },
+  "Pikaversum:16122369376630": {
+    "available": true,
+    "title": "Terapagos ex [ASC - 179/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/terapagos-ex-asc-179-217"
+  },
+  "Pikaversum:16122369180022": {
+    "available": true,
+    "title": "Aarune [DLR - 125/103]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/aarune-125-103-dlr-125-103"
+  },
+  "Pikaversum:16122368950646": {
+    "available": true,
+    "title": "Pikachu (Pokemon Day 2026) [MCAP - 051/162]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/pikachu-pokemon-day-2026-mcap-051-162"
+  },
+  "Pikaversum:16122368786806": {
+    "available": true,
+    "title": "Mega Froslass ex [ASC - 047/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/mega-froslass-ex-047-217-asc-047-217"
+  },
+  "Pikaversum:16122368622966": {
+    "available": true,
+    "title": "Team Rocket's Archer [DRI - 223/182]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/team-rocket-s-archer-223-182-dri-223-182"
+  },
+  "Pikaversum:16122368459126": {
+    "available": true,
+    "title": "Zangoose ex [ASC - 167/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/zangoose-ex-asc-167-217"
+  },
+  "Pikaversum:16122368262518": {
+    "available": true,
+    "title": "Masquerain [DLR - 104/103]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/masquerain-104-103-dlr-104-103"
+  },
+  "Pikaversum:16122368065910": {
+    "available": true,
+    "title": "Beautifly [ASC - 219/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/beautifly-219-217-asc-219-217"
+  },
+  "Pikaversum:16122367902070": {
+    "available": true,
+    "title": "Black Belt's Training [ASC - 255/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/black-belt-s-training-asc-255-217"
+  },
+  "Pikaversum:16122367672694": {
+    "available": true,
+    "title": "Jirachi ex [30C - 102/128]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/jirachi-ex-102-128-30c-102-128"
+  },
+  "Pikaversum:16122367443318": {
+    "available": true,
+    "title": "Lillie's Clefairy ex [ASC - 076/217]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/lillie-s-clefairy-ex-076-217-asc-076-217"
+  },
+  "Pikaversum:16122367246710": {
+    "available": true,
+    "title": "Marnie's Morpeko [SVP - 206]",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/marnie-s-morpeko-svp-206"
+  },
+  "PokeAlp:16440302600523": {
+    "available": true,
+    "title": "Pokémon Mega Dream EX (M2a) | Booster Japonais",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/pokemon-mega-dream-ex-m2a-booster-japonais"
   }
 }
