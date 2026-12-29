@@ -681,7 +681,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-mega-entwicklung-top-trainer-box"
   },
   "Cardmaniac:8319061852335": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Mega-Entwicklung Booster Box",
     "shop": "Cardmaniac",
     "url": "https://cardmaniac.ch/products/pokemon-tcg-mega-entwicklung-booster-box"
@@ -2667,7 +2667,7 @@
     "url": "https://pikaversum.ch/products/galarian-obstagoon-209-193-m2a-209-193"
   },
   "Pikaversum:15858952700278": {
-    "available": true,
+    "available": false,
     "title": "Drapion - 090/080 [M3 - 090/080]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/drapion-090-080-m3-090-080"
@@ -2697,7 +2697,7 @@
     "url": "https://pikaversum.ch/products/goldeen-084-081-m5-084-081"
   },
   "Pikaversum:15858951422326": {
-    "available": true,
+    "available": false,
     "title": "Crobat - 091/083 [m4 - 091/083]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/crobat-091-083-m4-091-083"
@@ -2745,7 +2745,7 @@
     "url": "https://pikaversum.ch/products/talonflame-083-080-m3-083-080"
   },
   "Pikaversum:15858949816694": {
-    "available": true,
+    "available": false,
     "title": "Fennekin - 085/083 [m4 - 085/083]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/fennekin-085-083-m4-085-083"
@@ -3867,7 +3867,7 @@
     "url": "https://pikaversum.ch/products/fan-rotom-250-217-asc-250-217"
   },
   "Pikaversum:15803171996022": {
-    "available": true,
+    "available": false,
     "title": "Larry's Staraptor [ASC - 249/217]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/larry-s-staraptor-249-217-asc-249-217"
@@ -5115,7 +5115,7 @@
     "url": "https://pikaversum.ch/products/aurorus-084-080-m3-084-080"
   },
   "Pikaversum:15782953779574": {
-    "available": true,
+    "available": false,
     "title": "Snorunt - 200/193 [M2a - 200/193]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/snorunt-200-193-m2a-200-193"
@@ -5127,7 +5127,7 @@
     "url": "https://pikaversum.ch/products/ninjask-065-063-m1s-065-063"
   },
   "Pikaversum:15782952436086": {
-    "available": true,
+    "available": false,
     "title": "Rowlet - 082/080 [M3 - 082/080]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/rowlet-082-080-m3-082-080"
@@ -5181,13 +5181,13 @@
     "url": "https://pikaversum.ch/products/aipom-075-066-sv4m-075-066"
   },
   "Pikaversum:15782951715190": {
-    "available": true,
+    "available": false,
     "title": "Raticate - 092/080 [M3 - 092/080]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/raticate-092-080-m3-092-080"
   },
   "Pikaversum:15782951518582": {
-    "available": true,
+    "available": false,
     "title": "Ambipom - 092/080 [M2 - 092/080]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/ambipom-092-080-m2-092-080"
@@ -7113,13 +7113,13 @@
     "url": "https://pikaversum.ch/products/mega-gardevoir-ex-226-193-m2a-high-class-pack-mega-dream-ex-665898"
   },
   "Pikaversum:15494773866870": {
-    "available": true,
+    "available": false,
     "title": "Medicham - 207/193 [M2a - 207/193]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/medicham-207-193-m2a-high-class-pack-mega-dream-ex-665878"
   },
   "Pikaversum:15494771802486": {
-    "available": true,
+    "available": false,
     "title": "Cynthia's Spiritomb - 208/193 [M2a - 208/193]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/cynthia-s-spiritomb-208-193-m2a-high-class-pack-mega-dream-ex-665879"
@@ -7461,7 +7461,7 @@
     "url": "https://pikaversum.ch/products/gulpin-112-102-sv7-stellar-miracle-567967"
   },
   "Pikaversum:15449380847990": {
-    "available": true,
+    "available": false,
     "title": "Dottler - 067/066 [SV4M - 067/066]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/dottler-067-066-sv4m-future-flash-566027"
@@ -7755,7 +7755,7 @@
     "url": "https://pikaversum.ch/products/fidough-085-078-sv1s-scarlet-ex-567202"
   },
   "Pikaversum:15424405733750": {
-    "available": true,
+    "available": false,
     "title": "Kingambit - 089/078 [SV1S - 089/078]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/kingambit-089-078-sv1s-scarlet-ex-567206"
@@ -9681,7 +9681,7 @@
     "url": "https://pikaversum.ch/products/arven-s-greedent-075-063-sv9a-heat-wave-arena-623323"
   },
   "Pikaversum:15324817162614": {
-    "available": true,
+    "available": false,
     "title": "Electrike - 073/063 [SV9a - 073/063]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/electrike-073-063-sv9a-heat-wave-arena-623321"
@@ -10389,7 +10389,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-summer-ex-tin-2025-zacian-koraidon"
   },
   "Pikaversum:15134871421302": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Destined Rivals Booster Box",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-destined-rivals-booster-box"
@@ -13641,7 +13641,7 @@
     "url": "https://pokealp.ch/products/pokemon-30th-anniversary-futuristic-gift-box-chinese"
   },
   "PokeAlp:15984729129291": {
-    "available": true,
+    "available": false,
     "title": "Pokémon MEGA 30th Celebration Booster Box Display (M6aF) | Édition Chinoise Traditionnelle",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-mega-30th-celebration-booster-display-m6af-traditional-chinese"
@@ -20062,7 +20062,7 @@
   },
   "BoosterBox:15827382600054": {
     "available": true,
-    "title": "Pokémon Prismatic Evolutions (SV08.5) Mini Tin (2 Packs)",
+    "title": "Pokémon Prismatic Evolutions (SV08.5) Mini Tin (Englisch, 2 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-prismatic-evolutions-mini-tin-en"
   },
@@ -20134,7 +20134,7 @@
   },
   "BoosterBox:15729711579510": {
     "available": false,
-    "title": "Pokémon Ascended Heroes (ME02.5) Elite Trainer Box (9 Packs)",
+    "title": "Pokémon Ascended Heroes (ME02.5) Elite Trainer Box (Englisch, 9 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-ascended-heroes-etb-en"
   },
@@ -21166,13 +21166,13 @@
   },
   "BoosterBox:15912678654326": {
     "available": false,
-    "title": "Pokémon 30 Jahre Tin-Box Feelinara-ex (4 Packs)",
+    "title": "Pokémon 30 Jahre Tin-Box Feelinara-ex (Deutsch, 4 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30-jahre-feelinara-ex-tin-de"
   },
   "BoosterBox:15912678621558": {
     "available": false,
-    "title": "Pokémon Erhabene Helden (ME02.5) Booster Bundle (6 Packs)",
+    "title": "Pokémon Erhabene Helden (ME02.5) Booster Bundle (Deutsch, 6 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-erhabene-helden-bundle-de"
   },
@@ -22521,7 +22521,7 @@
     "url": "https://japhunter.ch/products/pokemon-mega-special-deck-set-mega-feraligatr-dragonite-gengar-japanese-edition"
   },
   "JapHunter:15461731270979": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Card Game MEGA M6a 30th Celebration Booster Pack | 6 Holo Cards | Japanese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-card-game-mega-m6a-30th-celebration-booster-pack-japanese-edition"
@@ -22804,7 +22804,7 @@
   },
   "BoosterBox:15986992087414": {
     "available": false,
-    "title": "Pokémon 30 Jahre Tin-Box Quajutsu-ex (4 Packs)",
+    "title": "Pokémon 30 Jahre Tin-Box Quajutsu-ex (Deutsch, 4 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30-jahre-quajutsu-ex-tin-de"
   },
@@ -22911,7 +22911,7 @@
     "url": "https://pikaversum.ch/products/mega-zeraora-ex-098-084-me05-pitch-black-704855"
   },
   "Pikaversum:15990013952374": {
-    "available": true,
+    "available": false,
     "title": "Primarina [PBL - 088/084]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/primarina-088-084-me05-pitch-black-704845"
@@ -23415,7 +23415,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-lost-origin-booster-display-franzosisch-b-ware"
   },
   "Pikaversum:16001588658550": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG - Mega Zygarde ex Premium Collection (Englisch) – B-Ware",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-mega-zygarde-ex-premium-collection-englisch-b-ware"
@@ -24579,7 +24579,7 @@
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-start-deck-saiyan-raised-on-earth-fs13-edition-japonaise"
   },
   "PokeAlp:16205231882571": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Jeu de société « Es-tu de la Team Rocket ? » | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-jeu-de-societe-es-tu-de-la-team-rocket-edition-japonaise"
@@ -25054,7 +25054,7 @@
   },
   "BoosterBox:16051355812214": {
     "available": true,
-    "title": "Pokémon Prismatische Entwicklungen (SV08.5) Mini-Tin (2 Packs)",
+    "title": "Pokémon Prismatische Entwicklungen Mini-Tin (Deutsch, 2 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-prismatische-entwicklungen-tin-de"
   },
@@ -25066,7 +25066,7 @@
   },
   "BoosterBox:16051355746678": {
     "available": false,
-    "title": "Pokémon Erhabene Helden (ME02.5) Top-Trainer-Box (9 Packs)",
+    "title": "Pokémon Erhabene Helden (ME02.5) Top-Trainer-Box (Deutsch, 9 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-erhabene-helden-etb-de"
   },
@@ -25155,7 +25155,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-de"
   },
   "Mr. Packhouse:11182268809555": {
-    "available": true,
+    "available": false,
     "title": "Pokémon JCC – Épée et Bouclier – Astres Radieux (EB10) – Booster (FR)",
     "shop": "Mr. Packhouse",
     "url": "https://www.mrpackhouse.ch/products/pokemon-astres-radieux-booster-fr"
@@ -25269,7 +25269,7 @@
     "url": "https://www.mrpackhouse.ch/products/pokemon-mega-entwicklung-me01-booster-display-de"
   },
   "Pikaversum:16064122388854": {
-    "available": true,
+    "available": false,
     "title": "Bloodmoon Ursaluna ex - 084/066 [SV5a]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/bloodmoon-ursaluna-ex-084-066-sv5a-084-066"
@@ -25629,7 +25629,7 @@
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-genesect-ex-30cplb097/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-hisuian-zorua-30c145/": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Hisuian Zorua (30C145)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-hisuian-zorua-30c145/"
@@ -26074,7 +26074,7 @@
   },
   "BoosterBox:16113363452278": {
     "available": true,
-    "title": "Pokémon Prismatische Entwicklungen (SV08.5) Booster Bundle (6 Packs)",
+    "title": "Pokémon Prismatische Entwicklungen Booster Bundle (Deutsch, 6 Packs)",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-prismatische-entwicklungen-bundle-de"
   },
@@ -26115,7 +26115,7 @@
     "url": "https://pikaversum.ch/products/ultra-pro-collector-essentials-500-flat-pack-storage-box"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-chandelure-30c137/": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Chandelure (30C137)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-chandelure-30c137/"
@@ -26127,13 +26127,13 @@
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-crobat-lv-44-30cpl047/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-drifloon-30c136/": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Drifloon (30C136)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-drifloon-30c136/"
   },
   "The Uncommon Shop:https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-espeon-ex-30c070/": {
-    "available": true,
+    "available": false,
     "title": "Pokémon - Mega Evolution - 30th Classic Collection - Espeon ex (30C070)",
     "shop": "The Uncommon Shop",
     "url": "https://theuncommonshop.ch/product/pokemon-mega-evolution-30th-classic-collection-espeon-ex-30c070/"
@@ -26535,7 +26535,7 @@
     "url": "https://pikaversum.ch/products/pikachu-4-12-m18-004-012"
   },
   "Pikaversum:16122378944886": {
-    "available": true,
+    "available": false,
     "title": "Zapdos - 108/103 [m6a]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/zapdos-108-103-m6a-108-103"
@@ -26547,7 +26547,7 @@
     "url": "https://pikaversum.ch/products/pikachu-045-103-m6a-045-103"
   },
   "Pikaversum:16122378584438": {
-    "available": true,
+    "available": false,
     "title": "Pikachu - 028/103 [m6a]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pikachu-028-103-m6a-028-103"
@@ -26583,7 +26583,7 @@
     "url": "https://pikaversum.ch/products/shadowy-darkess-energy-m7-106-078"
   },
   "Pikaversum:16122377535862": {
-    "available": true,
+    "available": false,
     "title": "Lycanroc - 113/103 [m6a]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/lycanroc-113-103-m6a-113-103"
@@ -26631,7 +26631,7 @@
     "url": "https://pikaversum.ch/products/pikachu-018-103-m6a-018-103"
   },
   "Pikaversum:16122369802614": {
-    "available": true,
+    "available": false,
     "title": "Weavile [ASC - 228/217]",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/weavile-228-217-asc-228-217"
@@ -26719,5 +26719,17 @@
     "title": "Pokémon Mega Dream EX (M2a) | Booster Japonais",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-mega-dream-ex-m2a-booster-japonais"
+  },
+  "BoosterBox:16122731921782": {
+    "available": true,
+    "title": "Pokémon 30th Celebration Classic Collection Booster Pack",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-30th-celebration-classic-collection-booster-lose-en"
+  },
+  "BoosterBox:16122731725174": {
+    "available": true,
+    "title": "Pokémon Prismatic Evolutions Booster Bundle (Englisch, 6 Packs)",
+    "shop": "BoosterBox",
+    "url": "https://boosterbox.ch/products/pokemon-prismatic-evolutions-bundle-en"
   }
 }
