@@ -11763,7 +11763,7 @@
     "url": "https://japhunter.ch/products/psa-10-venusaur-ex-sar-200-165-pokemon-card-151-japanese-sv2a"
   },
   "JapHunter:15356808757571": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Blastoise ex SAR #202/165 – Pokémon Card 151 Japanese SV2a",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-blastoise-ex-sar-202-165-pokemon-card-151-japanese-sv2a"
@@ -12291,7 +12291,7 @@
     "url": "https://japhunter.ch/products/preorder-pokemon-chinese-new-year-2026-gift-box-limited-edition-simplified-chinese"
   },
   "JapHunter:15237595726147": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Gem Pack Vol. 4 Display (CHN)",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-gem-pack-vol-4-display-chn"
@@ -13581,7 +13581,7 @@
     "url": "https://japhunter.ch/products/vstar-univers-display-s12a"
   },
   "PokeAlp:15995030438219": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Center Special Box Bundle Tohoku, Hiroshima, Fukuoka (3 coffrets) | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-center-special-box-bundle-tohoku-hiroshima-fukuoka"
@@ -14967,7 +14967,7 @@
     "url": "https://pokeuri.ch/products/pokemon-mega-brave-pokemon-center-box"
   },
   "PokeUri:15470136394108": {
-    "available": true,
+    "available": false,
     "title": "2017 ENTEI GX #74 - PSA 10",
     "shop": "PokeUri",
     "url": "https://pokeuri.ch/products/2017-entei-gx-74-psa-10"
@@ -21381,7 +21381,7 @@
     "url": "https://japhunter.ch/products/psa-10-ivysaur-ar-167-165-pokemon-card-151-japanese-sv2a"
   },
   "JapHunter:15436327452995": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Wartortle AR #171/165 – Pokémon Card 151 Japanese SV2a",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-wartortle-ar-171-165-pokemon-card-151-japanese-sv2a"
@@ -23331,7 +23331,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-30th-celebration-card-set"
   },
   "PokeAlp:16148147339595": {
-    "available": false,
+    "available": true,
     "title": "Pokémon VSTAR Universe (s12a) | Display Japonais Scellé",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-vstar-universe-s12a-display-japonais-scelle"
@@ -23373,7 +23373,7 @@
     "url": "https://pokealp.ch/products/pokemon-night-wanderer-sv6a-display-japonais-scelle"
   },
   "PokeAlp:16148151959883": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Stella Miracle (sv7) | Display Japonais Scellé",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-stella-miracle-sv7-display-japonais-scelle"
@@ -23517,7 +23517,7 @@
     "url": "https://pokealp.ch/products/pokemon-sr-sar-mur-set-mega-brave-m1l-jp"
   },
   "PokeAlp:16158977261899": {
-    "available": false,
+    "available": true,
     "title": "Pokémon MEGA Special Deck Set | Méga-Aligatueur ex, Méga-Dracolosse ex & Méga-Ectoplasma ex | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-mega-special-deck-set-aligatueur-dracolosse-ectoplasma-edition-japonaise"
@@ -25815,7 +25815,7 @@
     "url": "https://pokealp.ch/products/pokemon-raging-surf-sv3a-display-japonais-scelle"
   },
   "PokeAlp:16148149961035": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Future Flash (sv4M) | Display Japonais Scellé",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-future-flash-sv4m-display-japonais-scelle"
@@ -25851,13 +25851,13 @@
     "url": "https://pokealp.ch/products/pokemon-regne-delta-me06-tripack-francais-3-boosters-otaria"
   },
   "PokeAlp:16374896492875": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Méga Puissances | Pokébox Française 4 Boosters, Modèle Aléatoire",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-mega-puissances-pokebox-francais-4-boosters"
   },
   "PokeAlp:16374894723403": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Méga-Amphinobi-ex | Collection Premium Française 8 Boosters",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-mega-amphinobi-ex-collection-premium-francais-8-boosters"
@@ -26067,7 +26067,7 @@
     "url": "https://boosterbox.ch/products/pokemon-flowing-fists-display-en"
   },
   "BoosterBox:16113363517814": {
-    "available": true,
+    "available": false,
     "title": "Pokémon 30th Celebration Booster Pack",
     "shop": "BoosterBox",
     "url": "https://boosterbox.ch/products/pokemon-30th-celebration-booster-lose-en"
@@ -26217,7 +26217,7 @@
     "url": "https://japhunter.ch/products/psa-10-lugia-classic-collection-142-103-30th-celebration-m6a-japanese"
   },
   "JapHunter:15516866904387": {
-    "available": true,
+    "available": false,
     "title": "PSA 10 Mew ex SAR #129/103 – 30th Celebration (M6a) Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/psa-10-mew-ex-sar-129-103-30th-celebration-m6a-japanese"
@@ -26403,7 +26403,7 @@
     "url": "https://pokealp.ch/products/ivysaur-ar-167-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
   },
   "PokeAlp:16418686435659": {
-    "available": true,
+    "available": false,
     "title": "Squirtle AR 170/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/squirtle-ar-170-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
@@ -26737,5 +26737,35 @@
     "title": "Pokémon Ectoplasma Elite Series | PRO-Binder Zippé Ultra PRO",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-ectoplasma-elite-series-pro-binder-zippe-ultra-pro"
+  },
+  "Pikaversum:16129564934518": {
+    "available": true,
+    "title": "Protecc Acryl Case für Pokémon Mini Tin Display – 8er",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/protecc-acryl-case-pokemon-mini-tin-display-8er"
+  },
+  "Pikaversum:16129564901750": {
+    "available": true,
+    "title": "Protecc Acryl Case für Pokémon Mini Tin Display – 10er",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/protecc-acryl-case-pokemon-mini-tin-display-10er"
+  },
+  "Pikaversum:16129564868982": {
+    "available": true,
+    "title": "Protecc Acryl Case für Pokémon Booster Bundle Display – ab ME2.5",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/protecc-acryl-case-pokemon-booster-bundle-display-ab-me2-5"
+  },
+  "Pikaversum:16129564836214": {
+    "available": true,
+    "title": "Protecc Acryl Case für Pokémon Booster Bundle – ab ME2.5",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/protecc-acryl-case-pokemon-booster-bundle-ab-me2-5"
+  },
+  "Pikaversum:16129564803446": {
+    "available": true,
+    "title": "Protecc Acryl Case für Pokémon Booster Bundle – bis ME02",
+    "shop": "Pikaversum",
+    "url": "https://pikaversum.ch/products/protecc-acryl-case-pokemon-booster-bundle-bis-me02"
   }
 }
