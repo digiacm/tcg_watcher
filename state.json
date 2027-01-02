@@ -10431,7 +10431,7 @@
     "url": "https://pikaversum.ch/products/pokemon-tcg-glory-of-team-rocket-jpn"
   },
   "Pikaversum:15133706289526": {
-    "available": true,
+    "available": false,
     "title": "Ultra Pro - Pokémon Booster Display - Acryl-Case",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/ultra-pro-pokemon-booster-display-acryl-box"
@@ -12663,7 +12663,7 @@
     "url": "https://japhunter.ch/products/pokemon-151c-set-3-gengar-surprise-booster-box-slim-chinese-edition-copie"
   },
   "JapHunter:15138216837443": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Black Bolt & White Flare SV11b SV11w Japanese Duo Booster Box Display",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/duo-box-black-bolt-amp-white-flare-sv11b-sv11w-japanese-booster-box"
@@ -12957,7 +12957,7 @@
     "url": "https://japhunter.ch/products/pokemon-white-flare-cards-sv11w-japanese"
   },
   "JapHunter:15036545335619": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Mega Brave + Mega Symphonia Duo Booster Box Display Japanese",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-mega-brave-mega-symphonia-booster-box-duo-set-japanese-edition-exclusive-collectors-offer"
@@ -13473,7 +13473,7 @@
     "url": "https://japhunter.ch/products/mask-of-change-display-sv6-copie"
   },
   "JapHunter:9600503185731": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Crimson Haze Booster sv5a",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/crimson-haze-booster-sv5a"
@@ -13641,7 +13641,7 @@
     "url": "https://pokealp.ch/products/pokemon-30th-anniversary-futuristic-gift-box-chinese"
   },
   "PokeAlp:15984729129291": {
-    "available": true,
+    "available": false,
     "title": "Pokémon MEGA 30th Celebration Booster Box Display (M6aF) | Édition Chinoise Traditionnelle",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-mega-30th-celebration-booster-display-m6af-traditional-chinese"
@@ -13767,7 +13767,7 @@
     "url": "https://pokealp.ch/products/pokemon-ar-set-storm-emeralda-m6-jp"
   },
   "PokeAlp:15906425373003": {
-    "available": false,
+    "available": true,
     "title": "Carte Pokémon PSA 10 Aléatoire | AR ou CHR Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/carte-pokemon-psa-10-aleatoire-ar-chr-japonaise"
@@ -14061,7 +14061,7 @@
     "url": "https://pokealp.ch/products/display-mega-inferno-x-m2-edition-japonaise"
   },
   "PokeAlp:15719630012747": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Pack de Gemmes Vol.5 (CBB5C) | Boîte Chinoise | 18 Boosters",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pack-de-gemmes-vol5-cbb5c-boite-chinois-simplifie"
@@ -16389,14 +16389,14 @@
     "url": "https://detsuki.ch/products/pokemon-mega-evolution-ascended-heroes-first-partners-deluxe-pin-collection"
   },
   "Detsuki:15573277409624": {
-    "available": false,
+    "available": true,
     "title": "LEGO® Pokémon 72152 - Pikachu and Poké Ball",
     "shop": "Detsuki",
     "url": "https://detsuki.ch/products/lego®-pokemon-72152-pikachu-and-poke-ball"
   },
   "Detsuki:15573276361048": {
-    "available": false,
-    "title": "LEGO® Pokémon 72152 - Eevee",
+    "available": true,
+    "title": "LEGO® Pokémon 72151 - Eevee",
     "shop": "Detsuki",
     "url": "https://detsuki.ch/products/lego®-pokemon-72152-eevee"
   },
@@ -16587,7 +16587,7 @@
     "url": "https://detsuki.ch/products/pokemon-mega-evolutions-elite-trainer-box-me01"
   },
   "Detsuki:15307040555352": {
-    "available": false,
+    "available": true,
     "title": "Pokémon Mega Evolutions Display Box (ME01)",
     "shop": "Detsuki",
     "url": "https://detsuki.ch/products/pokemon-mega-evolutions-display-box-me01"
@@ -21999,7 +21999,7 @@
     "url": "https://japhunter.ch/products/pokemon-regne-delta-me06-coffret-dresseur-d-elite-etb-mega-rayquaza-francais"
   },
   "JapHunter:15446300950851": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Gem Pack Vol.7 Booster Box Display (CBB7C) | Simplified Chinese Edition",
     "shop": "JapHunter",
     "url": "https://japhunter.ch/products/pokemon-gem-pack-vol-7-psyduck-booster-box-display-simplified-chinese-edition"
@@ -24549,7 +24549,7 @@
     "url": "https://pokealp.ch/products/dragon-ball-fusion-world-reach-the-god-fb12-booster-box-display-edition-japonaise"
   },
   "Pikaversum:16023523688822": {
-    "available": true,
+    "available": false,
     "title": "Pokémon TCG: 30th Celebration – Tech Sticker Collection Display (12 Stück) / EN",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-tech-sticker-collection-display-en"
@@ -24795,7 +24795,7 @@
     "url": "https://cardmaniac.ch/products/pokemon-tcg-30th-celebration-booster-pack"
   },
   "Pikaversum:16042940039542": {
-    "available": false,
+    "available": true,
     "title": "Pokémon TCG: 30th Celebration – Tech Sticker Collection (Englisch)",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-tech-sticker-collection-englisch"
@@ -25845,7 +25845,7 @@
     "url": "https://pokealp.ch/products/pokemon-equilibre-parfait-me03-tripack-francais-3-boosters-germignon"
   },
   "PokeAlp:16374898458955": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Méga-Évolution Règne Delta (ME06) | Tripack Français 3 Boosters + Promo Otaria",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-regne-delta-me06-tripack-francais-3-boosters-otaria"
@@ -26379,7 +26379,7 @@
     "url": "https://pokealp.ch/products/charizard-ex-sr-185-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
   },
   "PokeAlp:16418686697803": {
-    "available": true,
+    "available": false,
     "title": "Mew ex SR 195/165 | SV2a Pokémon 151 | PSA 10 Gem Mint | Édition Japonaise",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/mew-ex-sr-195-165-sv2a-pokemon-151-psa-10-gem-mint-edition-japonaise"
@@ -26733,7 +26733,7 @@
     "url": "https://boosterbox.ch/products/pokemon-prismatic-evolutions-bundle-en"
   },
   "PokeAlp:16449105166667": {
-    "available": true,
+    "available": false,
     "title": "Pokémon Ectoplasma Elite Series | PRO-Binder Zippé Ultra PRO",
     "shop": "PokeAlp",
     "url": "https://pokealp.ch/products/pokemon-ectoplasma-elite-series-pro-binder-zippe-ultra-pro"
@@ -26767,5 +26767,119 @@
     "title": "Protecc Acryl Case für Pokémon Booster Bundle – bis ME02",
     "shop": "Pikaversum",
     "url": "https://pikaversum.ch/products/protecc-acryl-case-pokemon-booster-bundle-bis-me02"
+  },
+  "JapHunter:15495794950467": {
+    "available": true,
+    "title": "Pokémon Incandescent Arcana (S11a) Booster Box | 20 Packs | Japanese Edition",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/pokemon-incandescent-arcana-s11a-booster-box-japanese-edition"
+  },
+  "JapHunter:15525545541955": {
+    "available": true,
+    "title": "Pokémon Visual Art Book 30th Anniversary | Art Book of Pokémon Video Games by GAME FREAK | BOOK 1, 2 & 3 | Japanese Edition",
+    "shop": "JapHunter",
+    "url": "https://japhunter.ch/products/pokemon-visual-art-book-30th-anniversary-game-freak-japanese"
+  },
+  "PokeAlp:16469820965195": {
+    "available": true,
+    "title": "Dragon Ball Super Divers 40ᵉ Anniversaire | Classeur Set 9 Pochettes | Édition Japonaise",
+    "shop": "PokeAlp",
+    "url": "https://pokealp.ch/products/dragon-ball-super-divers-40e-anniversaire-classeur-set-9-pochettes-japonais"
+  },
+  "PokeUri:15752639250812": {
+    "available": true,
+    "title": "POKÉMON BOOSTER MEGA DREAM EX",
+    "shop": "PokeUri",
+    "url": "https://pokeuri.ch/products/pokemon-booster-mega-dream-ex"
+  },
+  "Detsuki:16355452092760": {
+    "available": true,
+    "title": "Pokémon Terastal Grand Gathering Eeveelutions Premium Gift Box (CSV9.5C)",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-terastal-grand-gathering-eeveelutions-premium-gift-box-csv9-5c"
+  },
+  "Detsuki:16355366830424": {
+    "available": true,
+    "title": "Pokémon Heroic Charge ex Tin",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-tcg-heroic-charge-ex-tin"
+  },
+  "Detsuki:16355362111832": {
+    "available": true,
+    "title": "Pokémon Mega Evolution Flowing Fists Booster Display",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-tcg-mega-evolution-flowing-fists-booster-display"
+  },
+  "Detsuki:16355361915224": {
+    "available": true,
+    "title": "Pokémon Mega Rayquaza ex Premium Tournament Collection",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection"
+  },
+  "Detsuki:16355361653080": {
+    "available": true,
+    "title": "Pokémon Mega Evolution Flowing Fists Elite Trainer Box",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box"
+  },
+  "Detsuki:16355361489240": {
+    "available": true,
+    "title": "Pokémon Wonderful Waters Mini Tin",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-tcg-wonderful-waters-mini-tin"
+  },
+  "Detsuki:16355361423704": {
+    "available": true,
+    "title": "Pokémon Mega Evolution Flowing Fists Booster Bundle",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle"
+  },
+  "Detsuki:16355358507352": {
+    "available": true,
+    "title": "Pokémon Day 2027 Collection",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-day-2027-collection"
+  },
+  "Detsuki:16355357098328": {
+    "available": true,
+    "title": "Pokémon Valentine’s Box (2027)",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-tcg-valentines-box-2027"
+  },
+  "Detsuki:16355335569752": {
+    "available": true,
+    "title": "LEGO® Pokémon 72150 - Munchlax",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/lego-pokemon-72150-munchlax"
+  },
+  "Detsuki:16355335405912": {
+    "available": true,
+    "title": "LEGO® Pokémon 72168 - Rayquaza",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/lego-pokemon-72168-rayquaza"
+  },
+  "Detsuki:16355273671000": {
+    "available": true,
+    "title": "Pokémon Deck Crafter’s Collection – Meowth ex (2026)",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-deck-crafter-s-collection-meowth-ex-2026"
+  },
+  "Detsuki:16355213607256": {
+    "available": true,
+    "title": "Pokémon Enhanced 2-Pack Blister – Gengar (Q4 2026)",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-enhanced-2-pack-blister-gengar-q4-2026"
+  },
+  "Detsuki:16355169599832": {
+    "available": true,
+    "title": "Pokémon Sword & Shield – Astral Radiance Booster Display (36 Packs)",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/pokemon-sword-shield-astral-radiance-booster-display-36-packs-fr"
+  },
+  "Detsuki:16355033547096": {
+    "available": true,
+    "title": "Ultra PRO Pokémon Premium 4-Pocket Snap Binder",
+    "shop": "Detsuki",
+    "url": "https://detsuki.ch/products/ultra-pro-pokemon-premium-4-pocket-snap-binder"
   }
 }
